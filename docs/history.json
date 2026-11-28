@@ -1795,7 +1795,23 @@
    "Simms",
    "Rudoni"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    3,
+    0
+   ],
+   "scorers_home": [
+    {
+     "name": "Longstaff",
+     "n": 2
+    },
+    {
+     "name": "Calvert-Lewin",
+     "n": 1
+    }
+   ],
+   "scorers_away": []
+  }
  },
  "118": {
   "gw": 12,
@@ -1821,7 +1837,27 @@
    "O.Dango",
    "Anthony"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    4
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Wilson",
+     "n": 2
+    },
+    {
+     "name": "Ajer",
+     "n": 1
+    },
+    {
+     "name": "Schade",
+     "n": 1
+    }
+   ]
+  }
  },
  "116": {
   "gw": 12,
@@ -1847,7 +1883,32 @@
    "N.Jackson",
    "Manzambi"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    2
+   ],
+   "scorers_home": [
+    {
+     "name": "Davis",
+     "n": 1
+    },
+    {
+     "name": "Emersonn",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Alysson",
+     "n": 1
+    },
+    {
+     "name": "Gomes",
+     "n": 1
+    }
+   ]
+  }
  },
  "114": {
   "gw": 12,
@@ -2015,9 +2076,9 @@
    1
   ],
   "p": [
-   0.505,
-   0.223,
-   0.272
+   0.422,
+   0.234,
+   0.344
   ],
   "scorers_home": [
    "Thomas-Asante",
@@ -2043,7 +2104,7 @@
   "p": [
    0.648,
    0.172,
-   0.181
+   0.18
   ],
   "scorers_home": [
    "Emegha",
@@ -2067,9 +2128,9 @@
    0
   ],
   "p": [
-   0.509,
-   0.279,
-   0.212
+   0.505,
+   0.28,
+   0.214
   ],
   "scorers_home": [
    "McBurnie",
@@ -2093,9 +2154,9 @@
    1
   ],
   "p": [
-   0.702,
-   0.208,
-   0.09
+   0.695,
+   0.212,
+   0.093
   ],
   "scorers_home": [
    "Isak",
@@ -2119,9 +2180,9 @@
    0
   ],
   "p": [
-   0.435,
-   0.278,
-   0.287
+   0.36,
+   0.286,
+   0.354
   ],
   "scorers_home": [
    "Haaland",
@@ -2130,8 +2191,8 @@
   ],
   "scorers_away": [
    "Calvert-Lewin",
-   "Nmecha",
-   "Okafor"
+   "Longstaff",
+   "Nmecha"
   ],
   "actual": null
  },
@@ -2145,13 +2206,13 @@
    1
   ],
   "p": [
-   0.505,
-   0.257,
-   0.237
+   0.493,
+   0.26,
+   0.247
   ],
   "scorers_home": [
-   "McGinn",
    "N.Jackson",
+   "McGinn",
    "Manzambi"
   ],
   "scorers_away": [
@@ -2167,13 +2228,13 @@
   "home": "Bournemouth",
   "away": "Brighton",
   "pred": [
-   1,
-   0
+   0,
+   1
   ],
   "p": [
-   0.376,
-   0.259,
-   0.366
+   0.369,
+   0.258,
+   0.372
   ],
   "scorers_home": [
    "Evanilson",
@@ -2197,14 +2258,14 @@
    0
   ],
   "p": [
-   0.389,
-   0.302,
-   0.309
+   0.409,
+   0.295,
+   0.295
   ],
   "scorers_home": [
    "Schade",
-   "O.Dango",
-   "Anthony"
+   "Wilson",
+   "O.Dango"
   ],
   "scorers_away": [
    "Merino",
@@ -2223,9 +2284,9 @@
    1
   ],
   "p": [
-   0.654,
-   0.18,
-   0.166
+   0.661,
+   0.177,
+   0.162
   ],
   "scorers_home": [
    "Wissa",
@@ -2233,7 +2294,7 @@
    "Barnes"
   ],
   "scorers_away": [
-   "Zirkzee",
+   "Dorgu",
    "Mount",
    "B.Fernandes"
   ],
@@ -2249,9 +2310,9 @@
    0
   ],
   "p": [
-   0.484,
-   0.323,
-   0.193
+   0.476,
+   0.329,
+   0.194
   ],
   "scorers_home": [
    "Solanke",
