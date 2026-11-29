@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:06:03+00:00",
+ "generated": "2026-11-29T04:34:51+00:00",
  "gameweek": 13,
  "gameweek_name": "Gameweek 13",
  "deadline": "2026-12-01T18:30:00Z",
@@ -13,10 +13,10 @@
    "home": "Coventry City",
    "away": "Ipswich Town",
    "xg_home": 1.81,
-   "xg_away": 1.62,
-   "p_home": 0.422,
+   "xg_away": 1.61,
+   "p_home": 0.423,
    "p_draw": 0.234,
-   "p_away": 0.344,
+   "p_away": 0.342,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -30,7 +30,7 @@
    },
    "form_away": {
     "form": "LDDLLD",
-    "xg_for": 1.0,
+    "xg_for": 0.99,
     "xg_against": 2.26,
     "goals_for": 8,
     "goals_against": 12
@@ -40,7 +40,7 @@
    "scorers_home": [
     {
      "name": "Thomas-Asante",
-     "prob": 0.32,
+     "prob": 0.319,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -77,7 +77,7 @@
     },
     {
      "name": "Clarke",
-     "prob": 0.364,
+     "prob": 0.371,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -103,12 +103,12 @@
    "assists_away": [
     {
      "name": "Enciso",
-     "prob": 0.196,
+     "prob": 0.189,
      "doubt": false
     },
     {
      "name": "Fatawu",
-     "prob": 0.171,
+     "prob": 0.172,
      "doubt": false
     },
     {
@@ -575,8 +575,8 @@
    "xg_home": 1.61,
    "xg_away": 1.07,
    "p_home": 0.493,
-   "p_draw": 0.26,
-   "p_away": 0.247,
+   "p_draw": 0.261,
+   "p_away": 0.246,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -584,7 +584,7 @@
    "form_home": {
     "form": "WWDDDD",
     "xg_for": 1.7,
-    "xg_against": 1.6,
+    "xg_against": 1.58,
     "goals_for": 10,
     "goals_against": 8
    },
@@ -600,7 +600,7 @@
    "scorers_home": [
     {
      "name": "N.Jackson",
-     "prob": 0.318,
+     "prob": 0.322,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -614,7 +614,7 @@
     },
     {
      "name": "Manzambi",
-     "prob": 0.203,
+     "prob": 0.2,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -623,7 +623,7 @@
    "scorers_away": [
     {
      "name": "Barry",
-     "prob": 0.495,
+     "prob": 0.494,
      "doubt": false,
      "pen": true,
      "fav": true
@@ -645,6 +645,11 @@
    ],
    "assists_home": [
     {
+     "name": "Mbaye",
+     "prob": 0.152,
+     "doubt": false
+    },
+    {
      "name": "Manzambi",
      "prob": 0.151,
      "doubt": false
@@ -653,17 +658,12 @@
      "name": "McGinn",
      "prob": 0.15,
      "doubt": false
-    },
-    {
-     "name": "Mbaye",
-     "prob": 0.15,
-     "doubt": false
     }
    ],
    "assists_away": [
     {
      "name": "Dibling",
-     "prob": 0.331,
+     "prob": 0.33,
      "doubt": false
     },
     {
@@ -673,7 +673,7 @@
     },
     {
      "name": "George",
-     "prob": 0.162,
+     "prob": 0.161,
      "doubt": false
     }
    ]
@@ -1168,7 +1168,7 @@
    "team": "Coventry City",
    "opp": "Ipswich Town",
    "venue": "H",
-   "win": 0.422
+   "win": 0.423
   },
   {
    "team": "Brentford",
@@ -1204,7 +1204,7 @@
    "team": "Ipswich Town",
    "opp": "Coventry City",
    "venue": "A",
-   "win": 0.344
+   "win": 0.342
   },
   {
    "team": "Arsenal",
@@ -1216,7 +1216,7 @@
    "team": "Everton",
    "opp": "Aston Villa",
    "venue": "A",
-   "win": 0.247
+   "win": 0.246
   },
   {
    "team": "Nott'm Forest",
