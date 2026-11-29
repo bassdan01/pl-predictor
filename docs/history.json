@@ -1972,7 +1972,19 @@
    "Willock",
    "Barnes"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    1
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Barnes",
+     "n": 1
+    }
+   ]
+  }
  },
  "113": {
   "gw": 12,
@@ -1998,7 +2010,36 @@
    "Belloumi",
    "Cho"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    3
+   ],
+   "scorers_home": [
+    {
+     "name": "Wharton",
+     "n": 1
+    },
+    {
+     "name": "Strand Larsen",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Slater",
+     "n": 1
+    },
+    {
+     "name": "McBurnie",
+     "n": 1
+    },
+    {
+     "name": "Thomas",
+     "n": 1
+    }
+   ]
+  }
  },
  "115": {
   "gw": 12,
@@ -2024,7 +2065,28 @@
    "Tavernier",
    "Kluivert"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    2
+   ],
+   "scorers_home": [
+    {
+     "name": "Muniz",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Tavernier",
+     "n": 1
+    },
+    {
+     "name": "Kluivert",
+     "n": 1
+    }
+   ]
+  }
  },
  "120": {
   "gw": 12,
@@ -2050,7 +2112,19 @@
    "Gallagher",
    "Kudus"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    2
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Maddison",
+     "n": 2
+    }
+   ]
+  }
  },
  "111": {
   "gw": 12,
@@ -2076,7 +2150,32 @@
    "Foden",
    "Cherki"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    2
+   ],
+   "scorers_home": [
+    {
+     "name": "J.Timber",
+     "n": 1
+    },
+    {
+     "name": "Havertz",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Enzo",
+     "n": 1
+    },
+    {
+     "name": "Haaland",
+     "n": 1
+    }
+   ]
+  }
  },
  "125": {
   "gw": 13,
@@ -2088,9 +2187,9 @@
    1
   ],
   "p": [
-   0.423,
-   0.234,
-   0.343
+   0.404,
+   0.236,
+   0.36
   ],
   "scorers_home": [
    "Thomas-Asante",
@@ -2111,12 +2210,12 @@
   "away": "Crystal Palace",
   "pred": [
    3,
-   1
+   2
   ],
   "p": [
-   0.649,
-   0.171,
-   0.18
+   0.631,
+   0.174,
+   0.195
   ],
   "scorers_home": [
    "Emegha",
@@ -2124,9 +2223,9 @@
    "Rogers"
   ],
   "scorers_away": [
+   "Mateta",
    "Nketiah",
-   "Strand Larsen",
-   "Lerma"
+   "Strand Larsen"
   ],
   "actual": null
  },
@@ -2140,9 +2239,9 @@
    0
   ],
   "p": [
-   0.513,
-   0.28,
-   0.207
+   0.494,
+   0.277,
+   0.228
   ],
   "scorers_home": [
    "McBurnie",
@@ -2166,9 +2265,9 @@
    1
   ],
   "p": [
-   0.688,
-   0.218,
-   0.094
+   0.712,
+   0.204,
+   0.084
   ],
   "scorers_home": [
    "Isak",
@@ -2188,18 +2287,18 @@
   "home": "Man City",
   "away": "Leeds",
   "pred": [
-   1,
-   0
+   0,
+   1
   ],
   "p": [
-   0.363,
-   0.287,
-   0.35
+   0.333,
+   0.277,
+   0.39
   ],
   "scorers_home": [
    "Haaland",
    "Foden",
-   "Cherki"
+   "Enzo"
   ],
   "scorers_away": [
    "Calvert-Lewin",
@@ -2218,9 +2317,9 @@
    1
   ],
   "p": [
-   0.482,
-   0.268,
-   0.25
+   0.468,
+   0.27,
+   0.262
   ],
   "scorers_home": [
    "N.Jackson",
@@ -2240,23 +2339,23 @@
   "home": "Bournemouth",
   "away": "Brighton",
   "pred": [
-   0,
-   1
+   1,
+   0
   ],
   "p": [
-   0.369,
-   0.258,
-   0.373
+   0.376,
+   0.26,
+   0.364
   ],
   "scorers_home": [
    "Evanilson",
    "Tavernier",
-   "Kluivert"
+   "Kroupi.Jr"
   ],
   "scorers_away": [
    "Hinshelwood",
-   "Kostoulas",
-   "Ayari"
+   "Georginio",
+   "Kostoulas"
   ],
   "actual": null
  },
@@ -2270,9 +2369,9 @@
    0
   ],
   "p": [
-   0.409,
-   0.295,
-   0.296
+   0.428,
+   0.284,
+   0.288
   ],
   "scorers_home": [
    "Schade",
@@ -2280,9 +2379,9 @@
    "O.Dango"
   ],
   "scorers_away": [
-   "Merino",
+   "Gy\u00f6keres",
    "Havertz",
-   "Eze"
+   "Merino"
   ],
   "actual": null
  },
@@ -2297,13 +2396,13 @@
   ],
   "p": [
    0.662,
-   0.177,
-   0.161
+   0.182,
+   0.156
   ],
   "scorers_home": [
    "Wissa",
-   "Willock",
-   "Barnes"
+   "Barnes",
+   "Willock"
   ],
   "scorers_away": [
    "Dorgu",
@@ -2322,19 +2421,19 @@
    0
   ],
   "p": [
-   0.476,
-   0.329,
-   0.195
+   0.514,
+   0.306,
+   0.179
   ],
   "scorers_home": [
+   "Williams-Barnett",
    "Solanke",
-   "Gallagher",
-   "Kudus"
+   "Maddison"
   ],
   "scorers_away": [
    "Muniz",
    "Gonzalo",
-   "Bobb"
+   "Palacios"
   ],
   "actual": null
  }
