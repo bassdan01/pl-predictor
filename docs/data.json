@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:29:05+00:00",
+ "generated": "2026-11-30T05:04:04+00:00",
  "gameweek": 13,
  "gameweek_name": "Gameweek 13",
  "deadline": "2026-12-01T18:30:00Z",
@@ -460,19 +460,19 @@
    "kickoff": "2026-12-02T19:30:00Z",
    "home": "Man City",
    "away": "Leeds",
-   "xg_home": 1.23,
+   "xg_home": 1.22,
    "xg_away": 1.35,
-   "p_home": 0.333,
+   "p_home": 0.332,
    "p_draw": 0.277,
-   "p_away": 0.39,
+   "p_away": 0.391,
    "pred_home": 0,
    "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "WLLLDD",
-    "xg_for": 1.88,
-    "xg_against": 1.21,
+    "xg_for": 1.87,
+    "xg_against": 1.22,
     "goals_for": 8,
     "goals_against": 11
    },
@@ -488,7 +488,7 @@
    "scorers_home": [
     {
      "name": "Haaland",
-     "prob": 0.291,
+     "prob": 0.286,
      "doubt": false,
      "pen": true,
      "fav": true
@@ -502,7 +502,7 @@
     },
     {
      "name": "Enzo",
-     "prob": 0.148,
+     "prob": 0.149,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -539,7 +539,7 @@
     },
     {
      "name": "Doku",
-     "prob": 0.129,
+     "prob": 0.138,
      "doubt": false
     },
     {
@@ -798,9 +798,9 @@
    "away": "Arsenal",
    "xg_home": 1.36,
    "xg_away": 1.07,
-   "p_home": 0.428,
+   "p_home": 0.427,
    "p_draw": 0.284,
-   "p_away": 0.288,
+   "p_away": 0.289,
    "pred_home": 1,
    "pred_away": 0,
    "actual": null,
@@ -815,7 +815,7 @@
    "form_away": {
     "form": "WWWWDD",
     "xg_for": 1.47,
-    "xg_against": 0.96,
+    "xg_against": 0.95,
     "goals_for": 9,
     "goals_against": 4
    },
@@ -824,14 +824,14 @@
    "scorers_home": [
     {
      "name": "Schade",
-     "prob": 0.189,
+     "prob": 0.188,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Wilson",
-     "prob": 0.187,
+     "prob": 0.186,
      "doubt": true,
      "pen": false,
      "fav": false
@@ -854,7 +854,7 @@
     },
     {
      "name": "Havertz",
-     "prob": 0.201,
+     "prob": 0.204,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -870,7 +870,7 @@
    "assists_home": [
     {
      "name": "Damsgaard",
-     "prob": 0.199,
+     "prob": 0.198,
      "doubt": false
     },
     {
@@ -897,7 +897,7 @@
     },
     {
      "name": "Madueke",
-     "prob": 0.16,
+     "prob": 0.159,
      "doubt": false
     }
    ]
@@ -1168,7 +1168,7 @@
    "team": "Brentford",
    "opp": "Arsenal",
    "venue": "H",
-   "win": 0.428
+   "win": 0.427
   },
   {
    "team": "Coventry City",
@@ -1180,7 +1180,7 @@
    "team": "Leeds",
    "opp": "Man City",
    "venue": "A",
-   "win": 0.39
+   "win": 0.391
   },
   {
    "team": "Bournemouth",
@@ -1204,13 +1204,13 @@
    "team": "Man City",
    "opp": "Leeds",
    "venue": "H",
-   "win": 0.333
+   "win": 0.332
   },
   {
    "team": "Arsenal",
    "opp": "Brentford",
    "venue": "A",
-   "win": 0.288
+   "win": 0.289
   },
   {
    "team": "Everton",
