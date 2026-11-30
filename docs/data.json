@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T05:04:04+00:00",
+ "generated": "2026-11-30T17:45:02+00:00",
  "gameweek": 13,
  "gameweek_name": "Gameweek 13",
  "deadline": "2026-12-01T18:30:00Z",
@@ -405,15 +405,15 @@
      "fav": true
     },
     {
-     "name": "E.Le F\u00e9e",
-     "prob": 0.194,
-     "doubt": true,
-     "pen": true,
+     "name": "Fofana",
+     "prob": 0.121,
+     "doubt": false,
+     "pen": false,
      "fav": false
     },
     {
-     "name": "Fofana",
-     "prob": 0.121,
+     "name": "Rigg",
+     "prob": 0.075,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -438,11 +438,6 @@
    ],
    "assists_away": [
     {
-     "name": "E.Le F\u00e9e",
-     "prob": 0.07,
-     "doubt": true
-    },
-    {
      "name": "Talbi",
      "prob": 0.069,
      "doubt": false
@@ -450,6 +445,11 @@
     {
      "name": "N.Angulo",
      "prob": 0.049,
+     "doubt": false
+    },
+    {
+     "name": "O'Nien",
+     "prob": 0.031,
      "doubt": false
     }
    ]
@@ -938,14 +938,14 @@
      "name": "Wissa",
      "prob": 0.422,
      "doubt": false,
-     "pen": true,
+     "pen": false,
      "fav": true
     },
     {
      "name": "Barnes",
      "prob": 0.372,
      "doubt": false,
-     "pen": false,
+     "pen": true,
      "fav": false
     },
     {
@@ -1073,14 +1073,14 @@
      "name": "Muniz",
      "prob": 0.277,
      "doubt": false,
-     "pen": false,
+     "pen": true,
      "fav": true
     },
     {
      "name": "Gonzalo",
      "prob": 0.165,
      "doubt": false,
-     "pen": true,
+     "pen": false,
      "fav": false
     },
     {
