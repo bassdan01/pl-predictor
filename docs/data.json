@@ -1,135 +1,23 @@
 {
- "generated": "2026-12-01T08:05:34+00:00",
- "gameweek": 13,
- "gameweek_name": "Gameweek 13",
- "deadline": "2026-12-01T18:30:00Z",
+ "generated": "2026-12-02T09:44:50+00:00",
+ "gameweek": 14,
+ "gameweek_name": "Gameweek 14",
+ "deadline": "2026-12-05T11:00:00Z",
  "uses_xg": true,
- "games_played": 120,
+ "games_played": 121,
  "fixtures": [
   {
-   "id": 125,
-   "gw": 13,
-   "kickoff": "2026-12-01T20:00:00Z",
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "xg_home": 1.75,
-   "xg_away": 1.65,
-   "p_home": 0.404,
-   "p_draw": 0.236,
-   "p_away": 0.36,
-   "pred_home": 2,
-   "pred_away": 1,
-   "actual": null,
-   "finished": false,
-   "form_home": {
-    "form": "LLWLWL",
-    "xg_for": 0.97,
-    "xg_against": 1.54,
-    "goals_for": 8,
-    "goals_against": 13
-   },
-   "form_away": {
-    "form": "LDDLLD",
-    "xg_for": 0.99,
-    "xg_against": 2.26,
-    "goals_for": 8,
-    "goals_against": 12
-   },
-   "injured_home": 0,
-   "injured_away": 0,
-   "scorers_home": [
-    {
-     "name": "Thomas-Asante",
-     "prob": 0.317,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Simms",
-     "prob": 0.212,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Rudoni",
-     "prob": 0.18,
-     "doubt": false,
-     "pen": true,
-     "fav": false
-    }
-   ],
-   "scorers_away": [
-    {
-     "name": "Akpom",
-     "prob": 0.615,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Flemming",
-     "prob": 0.544,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Clarke",
-     "prob": 0.371,
-     "doubt": false,
-     "pen": true,
-     "fav": false
-    }
-   ],
-   "assists_home": [
-    {
-     "name": "Hamer",
-     "prob": 0.307,
-     "doubt": false
-    },
-    {
-     "name": "Rudoni",
-     "prob": 0.199,
-     "doubt": false
-    },
-    {
-     "name": "Thomas",
-     "prob": 0.12,
-     "doubt": false
-    }
-   ],
-   "assists_away": [
-    {
-     "name": "Enciso",
-     "prob": 0.189,
-     "doubt": false
-    },
-    {
-     "name": "Fatawu",
-     "prob": 0.172,
-     "doubt": false
-    },
-    {
-     "name": "Clarke",
-     "prob": 0.086,
-     "doubt": false
-    }
-   ]
-  },
-  {
-   "id": 124,
-   "gw": 13,
-   "kickoff": "2026-12-02T19:30:00Z",
+   "id": 134,
+   "gw": 14,
+   "kickoff": "2026-12-05T12:30:00Z",
    "home": "Chelsea",
-   "away": "Crystal Palace",
-   "xg_home": 2.83,
-   "xg_away": 1.58,
-   "p_home": 0.631,
-   "p_draw": 0.174,
-   "p_away": 0.195,
-   "pred_home": 3,
+   "away": "Liverpool",
+   "xg_home": 1.26,
+   "xg_away": 2.03,
+   "p_home": 0.229,
+   "p_draw": 0.223,
+   "p_away": 0.548,
+   "pred_home": 1,
    "pred_away": 2,
    "actual": null,
    "finished": false,
@@ -139,6 +27,118 @@
     "xg_against": 1.49,
     "goals_for": 7,
     "goals_against": 10
+   },
+   "form_away": {
+    "form": "WWLWWD",
+    "xg_for": 2.08,
+    "xg_against": 1.19,
+    "goals_for": 12,
+    "goals_against": 4
+   },
+   "injured_home": 0,
+   "injured_away": 0,
+   "scorers_home": [
+    {
+     "name": "Emegha",
+     "prob": 0.358,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Barco",
+     "prob": 0.197,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Rogers",
+     "prob": 0.153,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Isak",
+     "prob": 0.525,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Munoz",
+     "prob": 0.344,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Ngumoha",
+     "prob": 0.323,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "assists_home": [
+    {
+     "name": "Est\u00eav\u00e3o",
+     "prob": 0.162,
+     "doubt": false
+    },
+    {
+     "name": "Neto",
+     "prob": 0.092,
+     "doubt": false
+    },
+    {
+     "name": "Rogers",
+     "prob": 0.061,
+     "doubt": false
+    }
+   ],
+   "assists_away": [
+    {
+     "name": "Ngumoha",
+     "prob": 0.398,
+     "doubt": false
+    },
+    {
+     "name": "Wirtz",
+     "prob": 0.293,
+     "doubt": false
+    },
+    {
+     "name": "Szoboszlai",
+     "prob": 0.281,
+     "doubt": false
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "gw": 14,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "xg_home": 2.55,
+   "xg_away": 1.28,
+   "p_home": 0.644,
+   "p_draw": 0.184,
+   "p_away": 0.172,
+   "pred_home": 3,
+   "pred_away": 1,
+   "actual": null,
+   "finished": false,
+   "form_home": {
+    "form": "WWDDDD",
+    "xg_for": 1.7,
+    "xg_against": 1.58,
+    "goals_for": 10,
+    "goals_against": 8
    },
    "form_away": {
     "form": "LLLLLL",
@@ -151,22 +151,22 @@
    "injured_away": 0,
    "scorers_home": [
     {
-     "name": "Emegha",
-     "prob": 0.631,
+     "name": "N.Jackson",
+     "prob": 0.466,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
-     "name": "Barco",
-     "prob": 0.389,
+     "name": "McGinn",
+     "prob": 0.417,
      "doubt": false,
-     "pen": false,
+     "pen": true,
      "fav": false
     },
     {
-     "name": "Rogers",
-     "prob": 0.313,
+     "name": "Manzambi",
+     "prob": 0.302,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -175,469 +175,21 @@
    "scorers_away": [
     {
      "name": "Mateta",
-     "prob": 0.725,
+     "prob": 0.65,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "Nketiah",
-     "prob": 0.539,
+     "prob": 0.467,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Strand Larsen",
-     "prob": 0.318,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "assists_home": [
-    {
-     "name": "Est\u00eav\u00e3o",
-     "prob": 0.329,
-     "doubt": false
-    },
-    {
-     "name": "Neto",
-     "prob": 0.196,
-     "doubt": false
-    },
-    {
-     "name": "Rogers",
-     "prob": 0.133,
-     "doubt": false
-    }
-   ],
-   "assists_away": [
-    {
-     "name": "Osorio",
-     "prob": 0.308,
-     "doubt": false
-    },
-    {
-     "name": "Guessand",
-     "prob": 0.212,
-     "doubt": false
-    },
-    {
-     "name": "Yeremy",
-     "prob": 0.195,
-     "doubt": false
-    }
-   ]
-  },
-  {
-   "id": 126,
-   "gw": 13,
-   "kickoff": "2026-12-02T19:30:00Z",
-   "home": "Hull City",
-   "away": "Nott'm Forest",
-   "xg_home": 1.47,
-   "xg_away": 0.91,
-   "p_home": 0.494,
-   "p_draw": 0.277,
-   "p_away": 0.228,
-   "pred_home": 1,
-   "pred_away": 0,
-   "actual": null,
-   "finished": false,
-   "form_home": {
-    "form": "LDDLWW",
-    "xg_for": 1.0,
-    "xg_against": 1.47,
-    "goals_for": 8,
-    "goals_against": 7
-   },
-   "form_away": {
-    "form": "LDLWLW",
-    "xg_for": 1.42,
-    "xg_against": 1.31,
-    "goals_for": 7,
-    "goals_against": 9
-   },
-   "injured_home": 0,
-   "injured_away": 0,
-   "scorers_home": [
-    {
-     "name": "McBurnie",
-     "prob": 0.243,
-     "doubt": false,
-     "pen": true,
-     "fav": true
-    },
-    {
-     "name": "Belloumi",
-     "prob": 0.198,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Cho",
-     "prob": 0.153,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "scorers_away": [
-    {
-     "name": "Wood",
-     "prob": 0.365,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Igor Jesus",
-     "prob": 0.308,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Gibbs-White",
-     "prob": 0.246,
-     "doubt": false,
-     "pen": true,
-     "fav": false
-    }
-   ],
-   "assists_home": [
-    {
-     "name": "Cho",
-     "prob": 0.236,
-     "doubt": false
-    },
-    {
-     "name": "Belloumi",
-     "prob": 0.136,
-     "doubt": false
-    },
-    {
-     "name": "Gourna-Douath",
-     "prob": 0.071,
-     "doubt": false
-    }
-   ],
-   "assists_away": [
-    {
-     "name": "Gibbs-White",
-     "prob": 0.137,
-     "doubt": false
-    },
-    {
-     "name": "McAtee",
-     "prob": 0.106,
-     "doubt": false
-    },
-    {
-     "name": "Ndoye",
-     "prob": 0.105,
-     "doubt": false
-    }
-   ]
-  },
-  {
-   "id": 127,
-   "gw": 13,
-   "kickoff": "2026-12-02T19:30:00Z",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "xg_home": 1.94,
-   "xg_away": 0.51,
-   "p_home": 0.712,
-   "p_draw": 0.204,
-   "p_away": 0.084,
-   "pred_home": 2,
-   "pred_away": 1,
-   "actual": null,
-   "finished": false,
-   "form_home": {
-    "form": "WWLWWD",
-    "xg_for": 2.08,
-    "xg_against": 1.19,
-    "goals_for": 12,
-    "goals_against": 4
-   },
-   "form_away": {
-    "form": "LDLWDL",
-    "xg_for": 1.02,
-    "xg_against": 1.46,
-    "goals_for": 2,
-    "goals_against": 7
-   },
-   "injured_home": 0,
-   "injured_away": 0,
-   "scorers_home": [
-    {
-     "name": "Isak",
-     "prob": 0.425,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Munoz",
-     "prob": 0.27,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Ngumoha",
-     "prob": 0.252,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "scorers_away": [
-    {
-     "name": "Isidor",
-     "prob": 0.221,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Fofana",
-     "prob": 0.121,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Rigg",
-     "prob": 0.075,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "assists_home": [
-    {
-     "name": "Ngumoha",
-     "prob": 0.314,
-     "doubt": false
-    },
-    {
-     "name": "Wirtz",
-     "prob": 0.227,
-     "doubt": false
-    },
-    {
-     "name": "Szoboszlai",
-     "prob": 0.218,
-     "doubt": false
-    }
-   ],
-   "assists_away": [
-    {
-     "name": "Talbi",
-     "prob": 0.069,
-     "doubt": false
-    },
-    {
-     "name": "N.Angulo",
-     "prob": 0.049,
-     "doubt": false
-    },
-    {
-     "name": "O'Nien",
-     "prob": 0.031,
-     "doubt": false
-    }
-   ]
-  },
-  {
-   "id": 128,
-   "gw": 13,
-   "kickoff": "2026-12-02T19:30:00Z",
-   "home": "Man City",
-   "away": "Leeds",
-   "xg_home": 1.22,
-   "xg_away": 1.35,
-   "p_home": 0.332,
-   "p_draw": 0.277,
-   "p_away": 0.391,
-   "pred_home": 0,
-   "pred_away": 1,
-   "actual": null,
-   "finished": false,
-   "form_home": {
-    "form": "WLLLDD",
-    "xg_for": 1.87,
-    "xg_against": 1.22,
-    "goals_for": 8,
-    "goals_against": 11
-   },
-   "form_away": {
-    "form": "DDLWWW",
-    "xg_for": 1.74,
-    "xg_against": 0.84,
-    "goals_for": 9,
-    "goals_against": 4
-   },
-   "injured_home": 0,
-   "injured_away": 0,
-   "scorers_home": [
-    {
-     "name": "Haaland",
-     "prob": 0.286,
-     "doubt": false,
-     "pen": true,
-     "fav": true
-    },
-    {
-     "name": "Foden",
-     "prob": 0.178,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Enzo",
-     "prob": 0.149,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "scorers_away": [
-    {
-     "name": "Calvert-Lewin",
-     "prob": 0.372,
-     "doubt": false,
-     "pen": true,
-     "fav": true
-    },
-    {
-     "name": "Longstaff",
-     "prob": 0.251,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Nmecha",
-     "prob": 0.25,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "assists_home": [
-    {
-     "name": "Foden",
-     "prob": 0.166,
-     "doubt": false
-    },
-    {
-     "name": "Doku",
-     "prob": 0.138,
-     "doubt": false
-    },
-    {
-     "name": "Kova\u010di\u0107",
-     "prob": 0.121,
-     "doubt": false
-    }
-   ],
-   "assists_away": [
-    {
-     "name": "Longstaff",
-     "prob": 0.145,
-     "doubt": false
-    },
-    {
-     "name": "Justin",
-     "prob": 0.114,
-     "doubt": false
-    },
-    {
-     "name": "Stach",
-     "prob": 0.106,
-     "doubt": false
-    }
-   ]
-  },
-  {
-   "id": 121,
-   "gw": 13,
-   "kickoff": "2026-12-02T20:15:00Z",
-   "home": "Aston Villa",
-   "away": "Everton",
-   "xg_home": 1.51,
-   "xg_away": 1.07,
-   "p_home": 0.468,
-   "p_draw": 0.27,
-   "p_away": 0.262,
-   "pred_home": 2,
-   "pred_away": 1,
-   "actual": null,
-   "finished": false,
-   "form_home": {
-    "form": "WWDDDD",
-    "xg_for": 1.7,
-    "xg_against": 1.58,
-    "goals_for": 10,
-    "goals_against": 8
-   },
-   "form_away": {
-    "form": "LLWWLD",
-    "xg_for": 0.98,
-    "xg_against": 1.68,
-    "goals_for": 5,
-    "goals_against": 10
-   },
-   "injured_home": 0,
-   "injured_away": 0,
-   "scorers_home": [
-    {
-     "name": "N.Jackson",
-     "prob": 0.312,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "McGinn",
-     "prob": 0.274,
-     "doubt": false,
-     "pen": true,
-     "fav": false
-    },
-    {
-     "name": "Manzambi",
-     "prob": 0.193,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "scorers_away": [
-    {
-     "name": "Barry",
-     "prob": 0.447,
-     "doubt": false,
-     "pen": true,
-     "fav": true
-    },
-    {
-     "name": "Johnson",
-     "prob": 0.135,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Dewsbury-Hall",
-     "prob": 0.124,
+     "prob": 0.267,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -646,51 +198,51 @@
    "assists_home": [
     {
      "name": "Mbaye",
-     "prob": 0.146,
-     "doubt": false
-    },
-    {
-     "name": "McGinn",
-     "prob": 0.145,
+     "prob": 0.234,
      "doubt": false
     },
     {
      "name": "Manzambi",
-     "prob": 0.145,
+     "prob": 0.232,
+     "doubt": false
+    },
+    {
+     "name": "McGinn",
+     "prob": 0.231,
      "doubt": false
     }
    ],
    "assists_away": [
     {
-     "name": "Dibling",
-     "prob": 0.204,
+     "name": "Osorio",
+     "prob": 0.258,
      "doubt": false
     },
     {
-     "name": "Grealish",
-     "prob": 0.2,
+     "name": "Guessand",
+     "prob": 0.176,
      "doubt": false
     },
     {
-     "name": "George",
-     "prob": 0.158,
+     "name": "Yeremy",
+     "prob": 0.162,
      "doubt": false
     }
    ]
   },
   {
-   "id": 122,
-   "gw": 13,
-   "kickoff": "2026-12-02T20:15:00Z",
+   "id": 132,
+   "gw": 14,
+   "kickoff": "2026-12-05T15:00:00Z",
    "home": "Bournemouth",
-   "away": "Brighton",
-   "xg_home": 1.45,
-   "xg_away": 1.43,
-   "p_home": 0.376,
-   "p_draw": 0.26,
-   "p_away": 0.364,
-   "pred_home": 1,
-   "pred_away": 0,
+   "away": "Hull City",
+   "xg_home": 1.77,
+   "xg_away": 1.05,
+   "p_home": 0.537,
+   "p_draw": 0.245,
+   "p_away": 0.218,
+   "pred_home": 2,
+   "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
@@ -699,6 +251,342 @@
     "xg_against": 1.14,
     "goals_for": 13,
     "goals_against": 2
+   },
+   "form_away": {
+    "form": "LDDLWW",
+    "xg_for": 1.0,
+    "xg_against": 1.47,
+    "goals_for": 8,
+    "goals_against": 7
+   },
+   "injured_home": 0,
+   "injured_away": 0,
+   "scorers_home": [
+    {
+     "name": "Evanilson",
+     "prob": 0.37,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Tavernier",
+     "prob": 0.287,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Kroupi.Jr",
+     "prob": 0.271,
+     "doubt": false,
+     "pen": true,
+     "fav": false
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "McBurnie",
+     "prob": 0.225,
+     "doubt": false,
+     "pen": true,
+     "fav": true
+    },
+    {
+     "name": "Belloumi",
+     "prob": 0.183,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Cho",
+     "prob": 0.141,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "assists_home": [
+    {
+     "name": "Tavernier",
+     "prob": 0.171,
+     "doubt": false
+    },
+    {
+     "name": "Kroupi.Jr",
+     "prob": 0.156,
+     "doubt": false
+    },
+    {
+     "name": "Scott",
+     "prob": 0.127,
+     "doubt": false
+    }
+   ],
+   "assists_away": [
+    {
+     "name": "Cho",
+     "prob": 0.218,
+     "doubt": false
+    },
+    {
+     "name": "Belloumi",
+     "prob": 0.125,
+     "doubt": false
+    },
+    {
+     "name": "Gourna-Douath",
+     "prob": 0.065,
+     "doubt": false
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "gw": 14,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "home": "Leeds",
+   "away": "Ipswich Town",
+   "xg_home": 2.44,
+   "xg_away": 0.62,
+   "p_home": 0.772,
+   "p_draw": 0.157,
+   "p_away": 0.071,
+   "pred_home": 2,
+   "pred_away": 1,
+   "actual": null,
+   "finished": false,
+   "form_home": {
+    "form": "DDLWWW",
+    "xg_for": 1.74,
+    "xg_against": 0.84,
+    "goals_for": 9,
+    "goals_against": 4
+   },
+   "form_away": {
+    "form": "DDLLDL",
+    "xg_for": 0.86,
+    "xg_against": 2.05,
+    "goals_for": 6,
+    "goals_against": 11
+   },
+   "injured_home": 0,
+   "injured_away": 0,
+   "scorers_home": [
+    {
+     "name": "Calvert-Lewin",
+     "prob": 0.48,
+     "doubt": false,
+     "pen": true,
+     "fav": true
+    },
+    {
+     "name": "Longstaff",
+     "prob": 0.333,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Nmecha",
+     "prob": 0.332,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Akpom",
+     "prob": 0.32,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Flemming",
+     "prob": 0.186,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Clarke",
+     "prob": 0.159,
+     "doubt": false,
+     "pen": true,
+     "fav": false
+    }
+   ],
+   "assists_home": [
+    {
+     "name": "Longstaff",
+     "prob": 0.197,
+     "doubt": false
+    },
+    {
+     "name": "Justin",
+     "prob": 0.156,
+     "doubt": false
+    },
+    {
+     "name": "Stach",
+     "prob": 0.146,
+     "doubt": false
+    }
+   ],
+   "assists_away": [
+    {
+     "name": "Enciso",
+     "prob": 0.096,
+     "doubt": false
+    },
+    {
+     "name": "Fatawu",
+     "prob": 0.076,
+     "doubt": false
+    },
+    {
+     "name": "Clarke",
+     "prob": 0.045,
+     "doubt": false
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "gw": 14,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "home": "Man Utd",
+   "away": "Coventry City",
+   "xg_home": 1.92,
+   "xg_away": 1.7,
+   "p_home": 0.43,
+   "p_draw": 0.226,
+   "p_away": 0.343,
+   "pred_home": 2,
+   "pred_away": 1,
+   "actual": null,
+   "finished": false,
+   "form_home": {
+    "form": "DLLDLL",
+    "xg_for": 1.67,
+    "xg_against": 2.71,
+    "goals_for": 5,
+    "goals_against": 18
+   },
+   "form_away": {
+    "form": "LWLWLW",
+    "xg_for": 1.2,
+    "xg_against": 1.58,
+    "goals_for": 9,
+    "goals_against": 10
+   },
+   "injured_home": 0,
+   "injured_away": 0,
+   "scorers_home": [
+    {
+     "name": "Dorgu",
+     "prob": 0.442,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Mount",
+     "prob": 0.367,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "B.Fernandes",
+     "prob": 0.353,
+     "doubt": false,
+     "pen": true,
+     "fav": false
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Thomas-Asante",
+     "prob": 0.583,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Simms",
+     "prob": 0.242,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Rudoni",
+     "prob": 0.208,
+     "doubt": false,
+     "pen": true,
+     "fav": false
+    }
+   ],
+   "assists_home": [
+    {
+     "name": "B.Fernandes",
+     "prob": 0.224,
+     "doubt": false
+    },
+    {
+     "name": "Mbeumo",
+     "prob": 0.181,
+     "doubt": false
+    },
+    {
+     "name": "Martinez",
+     "prob": 0.168,
+     "doubt": false
+    }
+   ],
+   "assists_away": [
+    {
+     "name": "Hamer",
+     "prob": 0.306,
+     "doubt": false
+    },
+    {
+     "name": "Rudoni",
+     "prob": 0.23,
+     "doubt": false
+    },
+    {
+     "name": "Torp",
+     "prob": 0.153,
+     "doubt": false
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "gw": 14,
+   "kickoff": "2026-12-05T17:30:00Z",
+   "home": "Nott'm Forest",
+   "away": "Brighton",
+   "xg_home": 0.96,
+   "xg_away": 1.56,
+   "p_home": 0.227,
+   "p_draw": 0.266,
+   "p_away": 0.507,
+   "pred_home": 1,
+   "pred_away": 2,
+   "actual": null,
+   "finished": false,
+   "form_home": {
+    "form": "LDLWLW",
+    "xg_for": 1.42,
+    "xg_against": 1.31,
+    "goals_for": 7,
+    "goals_against": 9
    },
    "form_away": {
     "form": "WLWWLL",
@@ -711,22 +599,22 @@
    "injured_away": 0,
    "scorers_home": [
     {
-     "name": "Evanilson",
-     "prob": 0.317,
+     "name": "Wood",
+     "prob": 0.314,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
-     "name": "Tavernier",
-     "prob": 0.244,
+     "name": "Igor Jesus",
+     "prob": 0.263,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
-     "name": "Kroupi.Jr",
-     "prob": 0.23,
+     "name": "Gibbs-White",
+     "prob": 0.209,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -735,21 +623,21 @@
    "scorers_away": [
     {
      "name": "Hinshelwood",
-     "prob": 0.549,
+     "prob": 0.585,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Georginio",
-     "prob": 0.239,
+     "prob": 0.26,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Kostoulas",
-     "prob": 0.239,
+     "prob": 0.26,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -757,52 +645,52 @@
    ],
    "assists_home": [
     {
-     "name": "Tavernier",
-     "prob": 0.143,
+     "name": "Gibbs-White",
+     "prob": 0.115,
      "doubt": false
     },
     {
-     "name": "Kroupi.Jr",
-     "prob": 0.13,
+     "name": "McAtee",
+     "prob": 0.089,
      "doubt": false
     },
     {
-     "name": "Scott",
-     "prob": 0.106,
+     "name": "Ndoye",
+     "prob": 0.088,
      "doubt": false
     }
    ],
    "assists_away": [
     {
      "name": "Gro\u00df",
-     "prob": 0.186,
+     "prob": 0.203,
      "doubt": false
     },
     {
      "name": "Georginio",
-     "prob": 0.163,
+     "prob": 0.178,
      "doubt": false
     },
     {
      "name": "De Cuyper",
-     "prob": 0.153,
+     "prob": 0.167,
      "doubt": false
     }
    ]
   },
   {
-   "id": 123,
-   "gw": 13,
-   "kickoff": "2026-12-02T20:15:00Z",
+   "id": 133,
+   "gw": 14,
+   "kickoff": "2026-12-05T20:00:00Z",
    "home": "Brentford",
-   "away": "Arsenal",
-   "xg_home": 1.36,
-   "xg_away": 1.07,
-   "p_home": 0.427,
-   "p_draw": 0.284,
-   "p_away": 0.289,
-   "pred_home": 1,
-   "pred_away": 0,
+   "away": "Man City",
+   "xg_home": 2.05,
+   "xg_away": 1.22,
+   "p_home": 0.562,
+   "p_draw": 0.221,
+   "p_away": 0.217,
+   "pred_home": 2,
+   "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
@@ -813,32 +701,32 @@
     "goals_against": 5
    },
    "form_away": {
-    "form": "WWWWDD",
-    "xg_for": 1.47,
-    "xg_against": 0.95,
-    "goals_for": 9,
-    "goals_against": 4
+    "form": "WLLLDD",
+    "xg_for": 1.87,
+    "xg_against": 0.91,
+    "goals_for": 8,
+    "goals_against": 11
    },
    "injured_home": 0,
    "injured_away": 0,
    "scorers_home": [
     {
      "name": "Schade",
-     "prob": 0.188,
+     "prob": 0.269,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
-     "name": "Wilson",
-     "prob": 0.186,
-     "doubt": true,
+     "name": "O.Dango",
+     "prob": 0.195,
+     "doubt": false,
      "pen": false,
      "fav": false
     },
     {
-     "name": "O.Dango",
-     "prob": 0.134,
+     "name": "Anthony",
+     "prob": 0.174,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -846,22 +734,22 @@
    ],
    "scorers_away": [
     {
-     "name": "Gy\u00f6keres",
-     "prob": 0.247,
+     "name": "Haaland",
+     "prob": 0.349,
      "doubt": false,
-     "pen": false,
+     "pen": true,
      "fav": true
     },
     {
-     "name": "Havertz",
-     "prob": 0.204,
+     "name": "Foden",
+     "prob": 0.221,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
-     "name": "Merino",
-     "prob": 0.184,
+     "name": "Enzo",
+     "prob": 0.185,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -870,171 +758,59 @@
    "assists_home": [
     {
      "name": "Damsgaard",
-     "prob": 0.198,
+     "prob": 0.283,
      "doubt": false
     },
     {
      "name": "Yarmoliuk",
-     "prob": 0.12,
+     "prob": 0.174,
      "doubt": true
     },
     {
      "name": "Jensen",
-     "prob": 0.107,
+     "prob": 0.156,
      "doubt": false
     }
    ],
    "assists_away": [
     {
-     "name": "Rice",
-     "prob": 0.181,
-     "doubt": true
-    },
-    {
-     "name": "\u00d8degaard",
-     "prob": 0.162,
+     "name": "Foden",
+     "prob": 0.206,
      "doubt": false
     },
     {
-     "name": "Madueke",
-     "prob": 0.159,
-     "doubt": false
-    }
-   ]
-  },
-  {
-   "id": 129,
-   "gw": 13,
-   "kickoff": "2026-12-02T20:15:00Z",
-   "home": "Newcastle",
-   "away": "Man Utd",
-   "xg_home": 2.53,
-   "xg_away": 1.18,
-   "p_home": 0.662,
-   "p_draw": 0.182,
-   "p_away": 0.156,
-   "pred_home": 3,
-   "pred_away": 1,
-   "actual": null,
-   "finished": false,
-   "form_home": {
-    "form": "LWLDDW",
-    "xg_for": 1.18,
-    "xg_against": 1.59,
-    "goals_for": 6,
-    "goals_against": 5
-   },
-   "form_away": {
-    "form": "DLLDLL",
-    "xg_for": 1.67,
-    "xg_against": 2.71,
-    "goals_for": 5,
-    "goals_against": 18
-   },
-   "injured_home": 0,
-   "injured_away": 0,
-   "scorers_home": [
-    {
-     "name": "Wissa",
-     "prob": 0.422,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Barnes",
-     "prob": 0.372,
-     "doubt": false,
-     "pen": true,
-     "fav": false
-    },
-    {
-     "name": "Willock",
-     "prob": 0.304,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    }
-   ],
-   "scorers_away": [
-    {
-     "name": "Dorgu",
-     "prob": 0.367,
-     "doubt": false,
-     "pen": false,
-     "fav": true
-    },
-    {
-     "name": "Mount",
-     "prob": 0.301,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "B.Fernandes",
-     "prob": 0.289,
-     "doubt": false,
-     "pen": true,
-     "fav": false
-    }
-   ],
-   "assists_home": [
-    {
-     "name": "J.Murphy",
-     "prob": 0.232,
+     "name": "Doku",
+     "prob": 0.172,
      "doubt": false
     },
     {
-     "name": "Tour\u00e9",
-     "prob": 0.207,
-     "doubt": false
-    },
-    {
-     "name": "L.Miley",
-     "prob": 0.11,
-     "doubt": false
-    }
-   ],
-   "assists_away": [
-    {
-     "name": "B.Fernandes",
-     "prob": 0.18,
-     "doubt": false
-    },
-    {
-     "name": "Mbeumo",
-     "prob": 0.145,
-     "doubt": false
-    },
-    {
-     "name": "Martinez",
-     "prob": 0.134,
+     "name": "Kova\u010di\u0107",
+     "prob": 0.152,
      "doubt": false
     }
    ]
   },
   {
-   "id": 130,
-   "gw": 13,
-   "kickoff": "2026-12-03T20:00:00Z",
-   "home": "Spurs",
+   "id": 135,
+   "gw": 14,
+   "kickoff": "2026-12-06T14:00:00Z",
+   "home": "Everton",
    "away": "Fulham",
-   "xg_home": 1.28,
-   "xg_away": 0.63,
-   "p_home": 0.514,
-   "p_draw": 0.306,
-   "p_away": 0.179,
+   "xg_home": 1.09,
+   "xg_away": 0.96,
+   "p_home": 0.376,
+   "p_draw": 0.317,
+   "p_away": 0.307,
    "pred_home": 1,
    "pred_away": 0,
    "actual": null,
    "finished": false,
    "form_home": {
-    "form": "WWWLWW",
-    "xg_for": 1.64,
-    "xg_against": 0.76,
-    "goals_for": 11,
-    "goals_against": 2
+    "form": "LLWWLD",
+    "xg_for": 0.98,
+    "xg_against": 1.68,
+    "goals_for": 5,
+    "goals_against": 10
    },
    "form_away": {
     "form": "WWDDDL",
@@ -1047,22 +823,22 @@
    "injured_away": 0,
    "scorers_home": [
     {
-     "name": "Williams-Barnett",
-     "prob": 0.454,
+     "name": "Barry",
+     "prob": 0.375,
      "doubt": false,
-     "pen": false,
+     "pen": true,
      "fav": true
     },
     {
-     "name": "Solanke",
-     "prob": 0.301,
+     "name": "Johnson",
+     "prob": 0.109,
      "doubt": false,
-     "pen": true,
+     "pen": false,
      "fav": false
     },
     {
-     "name": "Maddison",
-     "prob": 0.204,
+     "name": "Dewsbury-Hall",
+     "prob": 0.1,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -1071,21 +847,245 @@
    "scorers_away": [
     {
      "name": "Muniz",
-     "prob": 0.277,
+     "prob": 0.388,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "Gonzalo",
-     "prob": 0.165,
+     "prob": 0.239,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Palacios",
+     "prob": 0.139,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "assists_home": [
+    {
+     "name": "Dibling",
+     "prob": 0.166,
+     "doubt": false
+    },
+    {
+     "name": "Grealish",
+     "prob": 0.163,
+     "doubt": false
+    },
+    {
+     "name": "George",
+     "prob": 0.128,
+     "doubt": false
+    }
+   ],
+   "assists_away": [
+    {
+     "name": "Iwobi",
+     "prob": 0.215,
+     "doubt": false
+    },
+    {
+     "name": "Castagne",
+     "prob": 0.101,
+     "doubt": false
+    },
+    {
+     "name": "King",
+     "prob": 0.1,
+     "doubt": false
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "gw": 14,
+   "kickoff": "2026-12-06T14:00:00Z",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "xg_home": 1.61,
+   "xg_away": 0.7,
+   "p_home": 0.588,
+   "p_draw": 0.258,
+   "p_away": 0.154,
+   "pred_home": 2,
+   "pred_away": 1,
+   "actual": null,
+   "finished": false,
+   "form_home": {
+    "form": "LWLDDW",
+    "xg_for": 1.18,
+    "xg_against": 1.59,
+    "goals_for": 6,
+    "goals_against": 5
+   },
+   "form_away": {
+    "form": "LDLWDL",
+    "xg_for": 1.02,
+    "xg_against": 1.46,
+    "goals_for": 2,
+    "goals_against": 7
+   },
+   "injured_home": 0,
+   "injured_away": 0,
+   "scorers_home": [
+    {
+     "name": "Wissa",
+     "prob": 0.294,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Barnes",
+     "prob": 0.256,
+     "doubt": false,
+     "pen": true,
+     "fav": false
+    },
+    {
+     "name": "Willock",
+     "prob": 0.205,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Isidor",
+     "prob": 0.289,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Fofana",
+     "prob": 0.162,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Rigg",
+     "prob": 0.102,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "assists_home": [
+    {
+     "name": "J.Murphy",
+     "prob": 0.154,
+     "doubt": false
+    },
+    {
+     "name": "Tour\u00e9",
+     "prob": 0.137,
+     "doubt": false
+    },
+    {
+     "name": "L.Miley",
+     "prob": 0.071,
+     "doubt": false
+    }
+   ],
+   "assists_away": [
+    {
+     "name": "Talbi",
      "prob": 0.094,
+     "doubt": false
+    },
+    {
+     "name": "N.Angulo",
+     "prob": 0.066,
+     "doubt": false
+    },
+    {
+     "name": "O'Nien",
+     "prob": 0.042,
+     "doubt": false
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "gw": 14,
+   "kickoff": "2026-12-06T16:30:00Z",
+   "home": "Spurs",
+   "away": "Arsenal",
+   "xg_home": 0.95,
+   "xg_away": 0.88,
+   "p_home": 0.35,
+   "p_draw": 0.339,
+   "p_away": 0.312,
+   "pred_home": 1,
+   "pred_away": 0,
+   "actual": null,
+   "finished": false,
+   "form_home": {
+    "form": "WWWLWW",
+    "xg_for": 1.64,
+    "xg_against": 0.63,
+    "goals_for": 11,
+    "goals_against": 2
+   },
+   "form_away": {
+    "form": "WWWWDD",
+    "xg_for": 1.47,
+    "xg_against": 0.95,
+    "goals_for": 9,
+    "goals_against": 4
+   },
+   "injured_home": 0,
+   "injured_away": 0,
+   "scorers_home": [
+    {
+     "name": "Williams-Barnett",
+     "prob": 0.361,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Solanke",
+     "prob": 0.233,
+     "doubt": false,
+     "pen": true,
+     "fav": false
+    },
+    {
+     "name": "Maddison",
+     "prob": 0.155,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Gy\u00f6keres",
+     "prob": 0.209,
+     "doubt": false,
+     "pen": false,
+     "fav": true
+    },
+    {
+     "name": "Havertz",
+     "prob": 0.171,
+     "doubt": false,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Merino",
+     "prob": 0.155,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -1094,34 +1094,34 @@
    "assists_home": [
     {
      "name": "Williams-Barnett",
-     "prob": 0.287,
+     "prob": 0.221,
      "doubt": false
     },
     {
      "name": "Udogie",
-     "prob": 0.241,
+     "prob": 0.185,
      "doubt": false
     },
     {
      "name": "Robertson",
-     "prob": 0.196,
+     "prob": 0.149,
      "doubt": false
     }
    ],
    "assists_away": [
     {
-     "name": "Iwobi",
-     "prob": 0.148,
+     "name": "Rice",
+     "prob": 0.152,
+     "doubt": true
+    },
+    {
+     "name": "\u00d8degaard",
+     "prob": 0.136,
      "doubt": false
     },
     {
-     "name": "Castagne",
-     "prob": 0.068,
-     "doubt": false
-    },
-    {
-     "name": "King",
-     "prob": 0.067,
+     "name": "Madueke",
+     "prob": 0.134,
      "doubt": false
     }
    ]
@@ -1129,135 +1129,186 @@
  ],
  "ranking": [
   {
-   "team": "Liverpool",
-   "opp": "Sunderland",
+   "team": "Leeds",
+   "opp": "Ipswich Town",
    "venue": "H",
-   "win": 0.712
-  },
-  {
-   "team": "Newcastle",
-   "opp": "Man Utd",
-   "venue": "H",
-   "win": 0.662
-  },
-  {
-   "team": "Chelsea",
-   "opp": "Crystal Palace",
-   "venue": "H",
-   "win": 0.631
-  },
-  {
-   "team": "Spurs",
-   "opp": "Fulham",
-   "venue": "H",
-   "win": 0.514
-  },
-  {
-   "team": "Hull City",
-   "opp": "Nott'm Forest",
-   "venue": "H",
-   "win": 0.494
+   "win": 0.772
   },
   {
    "team": "Aston Villa",
-   "opp": "Everton",
+   "opp": "Crystal Palace",
    "venue": "H",
-   "win": 0.468
+   "win": 0.644
+  },
+  {
+   "team": "Newcastle",
+   "opp": "Sunderland",
+   "venue": "H",
+   "win": 0.588
   },
   {
    "team": "Brentford",
-   "opp": "Arsenal",
-   "venue": "H",
-   "win": 0.427
-  },
-  {
-   "team": "Coventry City",
-   "opp": "Ipswich Town",
-   "venue": "H",
-   "win": 0.404
-  },
-  {
-   "team": "Leeds",
    "opp": "Man City",
+   "venue": "H",
+   "win": 0.562
+  },
+  {
+   "team": "Liverpool",
+   "opp": "Chelsea",
    "venue": "A",
-   "win": 0.391
+   "win": 0.548
   },
   {
    "team": "Bournemouth",
-   "opp": "Brighton",
+   "opp": "Hull City",
+   "venue": "H",
+   "win": 0.537
+  },
+  {
+   "team": "Brighton",
+   "opp": "Nott'm Forest",
+   "venue": "A",
+   "win": 0.507
+  },
+  {
+   "team": "Man Utd",
+   "opp": "Coventry City",
+   "venue": "H",
+   "win": 0.43
+  },
+  {
+   "team": "Everton",
+   "opp": "Fulham",
    "venue": "H",
    "win": 0.376
   },
   {
-   "team": "Brighton",
-   "opp": "Bournemouth",
-   "venue": "A",
-   "win": 0.364
-  },
-  {
-   "team": "Ipswich Town",
-   "opp": "Coventry City",
-   "venue": "A",
-   "win": 0.36
-  },
-  {
-   "team": "Man City",
-   "opp": "Leeds",
+   "team": "Spurs",
+   "opp": "Arsenal",
    "venue": "H",
-   "win": 0.332
+   "win": 0.35
+  },
+  {
+   "team": "Coventry City",
+   "opp": "Man Utd",
+   "venue": "A",
+   "win": 0.343
   },
   {
    "team": "Arsenal",
-   "opp": "Brentford",
+   "opp": "Spurs",
    "venue": "A",
-   "win": 0.289
-  },
-  {
-   "team": "Everton",
-   "opp": "Aston Villa",
-   "venue": "A",
-   "win": 0.262
-  },
-  {
-   "team": "Nott'm Forest",
-   "opp": "Hull City",
-   "venue": "A",
-   "win": 0.228
-  },
-  {
-   "team": "Crystal Palace",
-   "opp": "Chelsea",
-   "venue": "A",
-   "win": 0.195
+   "win": 0.312
   },
   {
    "team": "Fulham",
-   "opp": "Spurs",
+   "opp": "Everton",
    "venue": "A",
-   "win": 0.179
+   "win": 0.307
   },
   {
-   "team": "Man Utd",
-   "opp": "Newcastle",
+   "team": "Chelsea",
+   "opp": "Liverpool",
+   "venue": "H",
+   "win": 0.229
+  },
+  {
+   "team": "Nott'm Forest",
+   "opp": "Brighton",
+   "venue": "H",
+   "win": 0.227
+  },
+  {
+   "team": "Hull City",
+   "opp": "Bournemouth",
    "venue": "A",
-   "win": 0.156
+   "win": 0.218
+  },
+  {
+   "team": "Man City",
+   "opp": "Brentford",
+   "venue": "A",
+   "win": 0.217
+  },
+  {
+   "team": "Crystal Palace",
+   "opp": "Aston Villa",
+   "venue": "A",
+   "win": 0.172
   },
   {
    "team": "Sunderland",
-   "opp": "Liverpool",
+   "opp": "Newcastle",
    "venue": "A",
-   "win": 0.084
+   "win": 0.154
+  },
+  {
+   "team": "Ipswich Town",
+   "opp": "Leeds",
+   "venue": "A",
+   "win": 0.071
   }
  ],
  "results": {
   "summary": {
-   "matches": 50,
-   "result_right": 26,
+   "matches": 51,
+   "result_right": 27,
    "exact": 4,
-   "scorers_named": 300,
-   "scorers_hit": 47
+   "scorers_named": 306,
+   "scorers_hit": 48
   },
   "matches": [
+   {
+    "gw": 13,
+    "kickoff": "2026-12-01T20:00:00Z",
+    "home": "Coventry City",
+    "away": "Ipswich Town",
+    "pred": [
+     2,
+     1
+    ],
+    "actual": [
+     2,
+     0
+    ],
+    "result_ok": true,
+    "exact": false,
+    "scored_home": [
+     {
+      "name": "Thomas-Asante",
+      "n": 2
+     }
+    ],
+    "scored_away": [],
+    "pred_home": [
+     {
+      "name": "Thomas-Asante",
+      "hit": true
+     },
+     {
+      "name": "Simms",
+      "hit": false
+     },
+     {
+      "name": "Rudoni",
+      "hit": false
+     }
+    ],
+    "pred_away": [
+     {
+      "name": "Akpom",
+      "hit": false
+     },
+     {
+      "name": "Flemming",
+      "hit": false
+     },
+     {
+      "name": "Clarke",
+      "hit": false
+     }
+    ]
+   },
    {
     "gw": 12,
     "kickoff": "2026-11-29T16:30:00Z",
