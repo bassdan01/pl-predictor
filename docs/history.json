@@ -2239,7 +2239,28 @@
    "Nketiah",
    "Strand Larsen"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Colwill",
+     "n": 1
+    },
+    {
+     "name": "Est\u00eav\u00e3o",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Mateta",
+     "n": 1
+    }
+   ]
+  }
  },
  "126": {
   "gw": 13,
@@ -2265,7 +2286,24 @@
    "Igor Jesus",
    "Gibbs-White"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "McBurnie",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Yates",
+     "n": 1
+    }
+   ]
+  }
  },
  "127": {
   "gw": 13,
@@ -2291,7 +2329,28 @@
    "Fofana",
    "Rigg"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Wirtz",
+     "n": 1
+    },
+    {
+     "name": "Barcola",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Isidor",
+     "n": 1
+    }
+   ]
+  }
  },
  "128": {
   "gw": 13,
@@ -2317,7 +2376,23 @@
    "Longstaff",
    "Nmecha"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    0
+   ],
+   "scorers_home": [
+    {
+     "name": "Enzo",
+     "n": 1
+    },
+    {
+     "name": "Haaland",
+     "n": 1
+    }
+   ],
+   "scorers_away": []
+  }
  },
  "121": {
   "gw": 13,
@@ -2343,7 +2418,28 @@
    "Johnson",
    "Dewsbury-Hall"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Gomes",
+     "n": 1
+    },
+    {
+     "name": "Madjo",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "O'Brien",
+     "n": 1
+    }
+   ]
+  }
  },
  "122": {
   "gw": 13,
@@ -2369,7 +2465,14 @@
    "Georginio",
    "Kostoulas"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    0
+   ],
+   "scorers_home": [],
+   "scorers_away": []
+  }
  },
  "123": {
   "gw": 13,
@@ -2395,7 +2498,24 @@
    "Havertz",
    "Merino"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "O.Dango",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Eze",
+     "n": 1
+    }
+   ]
+  }
  },
  "129": {
   "gw": 13,
@@ -2421,7 +2541,24 @@
    "Mount",
    "B.Fernandes"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Barnes",
+     "n": 2
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Shaw",
+     "n": 1
+    }
+   ]
+  }
  },
  "130": {
   "gw": 13,
@@ -2459,9 +2596,9 @@
    2
   ],
   "p": [
-   0.229,
-   0.223,
-   0.548
+   0.249,
+   0.227,
+   0.524
   ],
   "scorers_home": [
    "Emegha",
@@ -2471,7 +2608,7 @@
   "scorers_away": [
    "Isak",
    "Munoz",
-   "Ngumoha"
+   "Barcola"
   ],
   "actual": null
  },
@@ -2485,14 +2622,14 @@
    1
   ],
   "p": [
-   0.644,
-   0.184,
-   0.172
+   0.658,
+   0.179,
+   0.163
   ],
   "scorers_home": [
    "N.Jackson",
    "McGinn",
-   "Manzambi"
+   "Buend\u00eda"
   ],
   "scorers_away": [
    "Mateta",
@@ -2511,19 +2648,19 @@
    1
   ],
   "p": [
-   0.537,
-   0.245,
-   0.218
+   0.509,
+   0.26,
+   0.23
   ],
   "scorers_home": [
+   "Kroupi.Jr",
    "Evanilson",
-   "Tavernier",
-   "Kroupi.Jr"
+   "Kluivert"
   ],
   "scorers_away": [
-   "McBurnie",
    "Belloumi",
-   "Cho"
+   "Cho",
+   "Thomas"
   ],
   "actual": null
  },
@@ -2537,14 +2674,14 @@
    1
   ],
   "p": [
-   0.772,
-   0.157,
-   0.071
+   0.722,
+   0.184,
+   0.093
   ],
   "scorers_home": [
    "Calvert-Lewin",
    "Longstaff",
-   "Nmecha"
+   "Okafor"
   ],
   "scorers_away": [
    "Akpom",
@@ -2563,9 +2700,9 @@
    1
   ],
   "p": [
-   0.43,
-   0.226,
-   0.343
+   0.438,
+   0.228,
+   0.334
   ],
   "scorers_home": [
    "Dorgu",
@@ -2585,23 +2722,23 @@
   "home": "Nott'm Forest",
   "away": "Brighton",
   "pred": [
-   1,
-   2
+   0,
+   1
   ],
   "p": [
-   0.227,
-   0.266,
-   0.507
+   0.237,
+   0.278,
+   0.485
   ],
   "scorers_home": [
    "Wood",
-   "Igor Jesus",
-   "Gibbs-White"
+   "Gibbs-White",
+   "Igor Jesus"
   ],
   "scorers_away": [
    "Hinshelwood",
-   "Georginio",
-   "Kostoulas"
+   "Kostoulas",
+   "Georginio"
   ],
   "actual": null
  },
@@ -2615,19 +2752,19 @@
    1
   ],
   "p": [
-   0.562,
-   0.221,
-   0.217
+   0.497,
+   0.237,
+   0.266
   ],
   "scorers_home": [
    "Schade",
    "O.Dango",
-   "Anthony"
+   "Thiago"
   ],
   "scorers_away": [
    "Haaland",
-   "Foden",
-   "Enzo"
+   "Cherki",
+   "Foden"
   ],
   "actual": null
  },
@@ -2641,9 +2778,9 @@
    0
   ],
   "p": [
-   0.376,
-   0.317,
-   0.307
+   0.39,
+   0.305,
+   0.305
   ],
   "scorers_home": [
    "Barry",
@@ -2667,19 +2804,19 @@
    1
   ],
   "p": [
-   0.588,
-   0.258,
-   0.154
+   0.609,
+   0.241,
+   0.15
   ],
   "scorers_home": [
-   "Wissa",
    "Barnes",
+   "Wissa",
    "Willock"
   ],
   "scorers_away": [
+   "Brobbey",
    "Isidor",
-   "Fofana",
-   "Rigg"
+   "Fofana"
   ],
   "actual": null
  },
@@ -2693,9 +2830,9 @@
    0
   ],
   "p": [
-   0.35,
-   0.339,
-   0.312
+   0.34,
+   0.331,
+   0.329
   ],
   "scorers_home": [
    "Williams-Barnett",
@@ -2703,9 +2840,9 @@
    "Maddison"
   ],
   "scorers_away": [
-   "Gy\u00f6keres",
-   "Havertz",
-   "Merino"
+   "Merino",
+   "Eze",
+   "Gy\u00f6keres"
   ],
   "actual": null
  }
