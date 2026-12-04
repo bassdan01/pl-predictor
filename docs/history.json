@@ -2584,7 +2584,24 @@
    "Gonzalo",
    "Palacios"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Bergvall",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Muniz",
+     "n": 1
+    }
+   ]
+  }
  },
  "134": {
   "gw": 14,
@@ -2598,7 +2615,7 @@
   "p": [
    0.249,
    0.227,
-   0.524
+   0.525
   ],
   "scorers_home": [
    "Emegha",
@@ -2650,7 +2667,7 @@
   "p": [
    0.509,
    0.26,
-   0.23
+   0.231
   ],
   "scorers_home": [
    "Kroupi.Jr",
@@ -2700,9 +2717,9 @@
    1
   ],
   "p": [
-   0.438,
+   0.437,
    0.228,
-   0.334
+   0.335
   ],
   "scorers_home": [
    "Dorgu",
@@ -2726,9 +2743,9 @@
    1
   ],
   "p": [
-   0.237,
+   0.236,
    0.278,
-   0.485
+   0.486
   ],
   "scorers_home": [
    "Wood",
@@ -2778,9 +2795,9 @@
    0
   ],
   "p": [
-   0.39,
-   0.305,
-   0.305
+   0.386,
+   0.307,
+   0.306
   ],
   "scorers_home": [
    "Barry",
@@ -2790,7 +2807,7 @@
   "scorers_away": [
    "Muniz",
    "Gonzalo",
-   "Palacios"
+   "King"
   ],
   "actual": null
  },
@@ -2826,17 +2843,17 @@
   "home": "Spurs",
   "away": "Arsenal",
   "pred": [
-   1,
-   0
+   0,
+   1
   ],
   "p": [
-   0.34,
-   0.331,
-   0.329
+   0.311,
+   0.33,
+   0.359
   ],
   "scorers_home": [
-   "Williams-Barnett",
    "Solanke",
+   "Williams-Barnett",
    "Maddison"
   ],
   "scorers_away": [
