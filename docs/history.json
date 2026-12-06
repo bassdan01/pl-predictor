@@ -2936,7 +2936,32 @@
    "Gonzalo",
    "King"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    2
+   ],
+   "scorers_home": [
+    {
+     "name": "Dewsbury-Hall",
+     "n": 1
+    },
+    {
+     "name": "Barry",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Tete",
+     "n": 1
+    },
+    {
+     "name": "Larsson",
+     "n": 1
+    }
+   ]
+  }
  },
  "138": {
   "gw": 14,
@@ -2962,7 +2987,19 @@
    "Isidor",
    "Fofana"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    1
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Hume",
+     "n": 1
+    }
+   ]
+  }
  },
  "140": {
   "gw": 14,
@@ -2988,7 +3025,24 @@
    "Eze",
    "Gy\u00f6keres"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Kudus",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Gabriel",
+     "n": 1
+    }
+   ]
+  }
  },
  "145": {
   "gw": 15,
@@ -2996,18 +3050,18 @@
   "home": "Fulham",
   "away": "Brentford",
   "pred": [
-   0,
-   1
+   1,
+   2
   ],
   "p": [
-   0.279,
-   0.283,
-   0.438
+   0.264,
+   0.258,
+   0.479
   ],
   "scorers_home": [
    "Muniz",
-   "Gonzalo",
-   "Larsson"
+   "Larsson",
+   "Gonzalo"
   ],
   "scorers_away": [
    "Thiago",
@@ -3026,9 +3080,9 @@
    2
   ],
   "p": [
-   0.287,
-   0.248,
-   0.465
+   0.319,
+   0.255,
+   0.426
   ],
   "scorers_home": [
    "Akpom",
@@ -3052,9 +3106,9 @@
    0
   ],
   "p": [
-   0.352,
+   0.351,
    0.307,
-   0.341
+   0.342
   ],
   "scorers_home": [
    "Isak",
@@ -3078,9 +3132,9 @@
    1
   ],
   "p": [
-   0.618,
-   0.186,
-   0.195
+   0.614,
+   0.188,
+   0.199
   ],
   "scorers_home": [
    "Haaland",
@@ -3104,14 +3158,14 @@
    1
   ],
   "p": [
-   0.566,
-   0.249,
-   0.186
+   0.517,
+   0.261,
+   0.223
   ],
   "scorers_home": [
-   "Merino",
+   "Gy\u00f6keres",
    "Eze",
-   "Gy\u00f6keres"
+   "Merino"
   ],
   "scorers_away": [
    "Kroupi.Jr",
@@ -3130,9 +3184,9 @@
    1
   ],
   "p": [
-   0.65,
-   0.227,
-   0.124
+   0.639,
+   0.221,
+   0.139
   ],
   "scorers_home": [
    "Hinshelwood",
@@ -3141,8 +3195,8 @@
   ],
   "scorers_away": [
    "Barry",
-   "Johnson",
-   "Dewsbury-Hall"
+   "Dewsbury-Hall",
+   "Johnson"
   ],
   "actual": null
  },
@@ -3156,9 +3210,9 @@
    1
   ],
   "p": [
-   0.286,
-   0.318,
-   0.397
+   0.302,
+   0.321,
+   0.377
   ],
   "scorers_home": [
    "Brobbey",
@@ -3182,9 +3236,9 @@
    2
   ],
   "p": [
-   0.335,
+   0.332,
    0.235,
-   0.43
+   0.433
   ],
   "scorers_home": [
    "Thomas-Asante",
@@ -3208,9 +3262,9 @@
    1
   ],
   "p": [
-   0.453,
-   0.205,
-   0.342
+   0.45,
+   0.204,
+   0.345
   ],
   "scorers_home": [
    "Nketiah",
@@ -3234,9 +3288,9 @@
    0
   ],
   "p": [
-   0.399,
-   0.326,
-   0.276
+   0.389,
+   0.317,
+   0.294
   ],
   "scorers_home": [
    "McBurnie",
@@ -3244,9 +3298,9 @@
    "Cho"
   ],
   "scorers_away": [
+   "Maddison",
    "Solanke",
-   "Williams-Barnett",
-   "Maddison"
+   "Williams-Barnett"
   ],
   "actual": null
  }
