@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:00:13+00:00",
+ "generated": "2026-12-11T08:44:00+00:00",
  "gameweek": 15,
  "gameweek_name": "Gameweek 15",
  "deadline": "2026-12-12T13:30:00Z",
@@ -1047,22 +1047,22 @@
    "injured_away": 0,
    "scorers_home": [
     {
+     "name": "Gelhardt",
+     "prob": 0.337,
+     "doubt": true,
+     "pen": false,
+     "fav": true
+    },
+    {
      "name": "McBurnie",
      "prob": 0.207,
      "doubt": false,
      "pen": true,
-     "fav": true
+     "fav": false
     },
     {
      "name": "Belloumi",
      "prob": 0.196,
-     "doubt": false,
-     "pen": false,
-     "fav": false
-    },
-    {
-     "name": "Cho",
-     "prob": 0.12,
      "doubt": false,
      "pen": false,
      "fav": false
