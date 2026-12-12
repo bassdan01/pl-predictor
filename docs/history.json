@@ -3068,7 +3068,23 @@
    "Schade",
    "O.Dango"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    2
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Lewis-Potter",
+     "n": 1
+    },
+    {
+     "name": "Anthony",
+     "n": 1
+    }
+   ]
+  }
  },
  "147": {
   "gw": 15,
@@ -3094,7 +3110,19 @@
    "Wissa",
    "Willock"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    3
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Fernandez-Pardo",
+     "n": 2
+    }
+   ]
+  }
  },
  "148": {
   "gw": 15,
@@ -3120,7 +3148,14 @@
    "Nmecha",
    "Longstaff"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    0
+   ],
+   "scorers_home": [],
+   "scorers_away": []
+  }
  },
  "149": {
   "gw": 15,
@@ -3146,7 +3181,36 @@
    "Barco",
    "Rogers"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    3,
+    3
+   ],
+   "scorers_home": [
+    {
+     "name": "Ndiaye",
+     "n": 1
+    },
+    {
+     "name": "Haaland",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Rogers",
+     "n": 1
+    },
+    {
+     "name": "Colwill",
+     "n": 1
+    },
+    {
+     "name": "Palmer",
+     "n": 1
+    }
+   ]
+  }
  },
  "141": {
   "gw": 15,
@@ -3301,6 +3365,266 @@
    "Maddison",
    "Solanke",
    "Williams-Barnett"
+  ],
+  "actual": null
+ },
+ "153": {
+  "gw": 16,
+  "kickoff": "2026-12-19T12:30:00Z",
+  "home": "Brentford",
+  "away": "Newcastle",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.565,
+   0.235,
+   0.2
+  ],
+  "scorers_home": [
+   "Thiago",
+   "Schade",
+   "Anthony"
+  ],
+  "scorers_away": [
+   "Fernandez-Pardo",
+   "Barnes",
+   "Willock"
+  ],
+  "actual": null
+ },
+ "152": {
+  "gw": 16,
+  "kickoff": "2026-12-19T15:00:00Z",
+  "home": "Bournemouth",
+  "away": "Coventry City",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.696,
+   0.182,
+   0.122
+  ],
+  "scorers_home": [
+   "Kroupi.Jr",
+   "Adli",
+   "Evanilson"
+  ],
+  "scorers_away": [
+   "Thomas-Asante",
+   "Rudoni",
+   "Simms"
+  ],
+  "actual": null
+ },
+ "156": {
+  "gw": 16,
+  "kickoff": "2026-12-19T15:00:00Z",
+  "home": "Leeds",
+  "away": "Fulham",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.558,
+   0.271,
+   0.171
+  ],
+  "scorers_home": [
+   "Calvert-Lewin",
+   "Nmecha",
+   "Tanaka"
+  ],
+  "scorers_away": [
+   "Muniz",
+   "Gonzalo",
+   "Palacios"
+  ],
+  "actual": null
+ },
+ "158": {
+  "gw": 16,
+  "kickoff": "2026-12-19T15:00:00Z",
+  "home": "Man City",
+  "away": "Hull City",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.505,
+   0.242,
+   0.253
+  ],
+  "scorers_home": [
+   "Haaland",
+   "Foden",
+   "Semenyo"
+  ],
+  "scorers_away": [
+   "Gelhardt",
+   "McBurnie",
+   "Belloumi"
+  ],
+  "actual": null
+ },
+ "157": {
+  "gw": 16,
+  "kickoff": "2026-12-19T17:30:00Z",
+  "home": "Liverpool",
+  "away": "Spurs",
+  "pred": [
+   1,
+   0
+  ],
+  "p": [
+   0.41,
+   0.308,
+   0.283
+  ],
+  "scorers_home": [
+   "Isak",
+   "Barcola",
+   "Koumas"
+  ],
+  "scorers_away": [
+   "Maddison",
+   "Solanke",
+   "Williams-Barnett"
+  ],
+  "actual": null
+ },
+ "154": {
+  "gw": 16,
+  "kickoff": "2026-12-20T14:00:00Z",
+  "home": "Brighton",
+  "away": "Ipswich Town",
+  "pred": [
+   3,
+   1
+  ],
+  "p": [
+   0.781,
+   0.151,
+   0.069
+  ],
+  "scorers_home": [
+   "Hinshelwood",
+   "Kostoulas",
+   "Georginio"
+  ],
+  "scorers_away": [
+   "Akpom",
+   "Flemming",
+   "Clarke"
+  ],
+  "actual": null
+ },
+ "159": {
+  "gw": 16,
+  "kickoff": "2026-12-20T14:00:00Z",
+  "home": "Nott'm Forest",
+  "away": "Everton",
+  "pred": [
+   1,
+   0
+  ],
+  "p": [
+   0.442,
+   0.277,
+   0.281
+  ],
+  "scorers_home": [
+   "Wood",
+   "Gibbs-White",
+   "Igor Jesus"
+  ],
+  "scorers_away": [
+   "Barry",
+   "Dewsbury-Hall",
+   "Johnson"
+  ],
+  "actual": null
+ },
+ "160": {
+  "gw": 16,
+  "kickoff": "2026-12-20T14:00:00Z",
+  "home": "Sunderland",
+  "away": "Crystal Palace",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.455,
+   0.259,
+   0.286
+  ],
+  "scorers_home": [
+   "Brobbey",
+   "Isidor",
+   "Fofana"
+  ],
+  "scorers_away": [
+   "Nketiah",
+   "Mateta",
+   "Strand Larsen"
+  ],
+  "actual": null
+ },
+ "151": {
+  "gw": 16,
+  "kickoff": "2026-12-20T16:30:00Z",
+  "home": "Arsenal",
+  "away": "Man Utd",
+  "pred": [
+   3,
+   1
+  ],
+  "p": [
+   0.748,
+   0.155,
+   0.097
+  ],
+  "scorers_home": [
+   "Gy\u00f6keres",
+   "Eze",
+   "Merino"
+  ],
+  "scorers_away": [
+   "Mount",
+   "Dorgu",
+   "Mbeumo"
+  ],
+  "actual": null
+ },
+ "155": {
+  "gw": 16,
+  "kickoff": "2026-12-21T20:00:00Z",
+  "home": "Chelsea",
+  "away": "Aston Villa",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.539,
+   0.197,
+   0.264
+  ],
+  "scorers_home": [
+   "Emegha",
+   "Barco",
+   "Colwill"
+  ],
+  "scorers_away": [
+   "N.Jackson",
+   "McGinn",
+   "Goretzka"
   ],
   "actual": null
  }
