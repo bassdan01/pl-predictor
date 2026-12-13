@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:14:49+00:00",
+ "generated": "2026-12-13T10:45:33+00:00",
  "gameweek": 16,
  "gameweek_name": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -12,11 +12,11 @@
    "kickoff": "2026-12-19T12:30:00Z",
    "home": "Brentford",
    "away": "Newcastle",
-   "xg_home": 1.87,
+   "xg_home": 1.86,
    "xg_away": 1.03,
-   "p_home": 0.565,
-   "p_draw": 0.235,
-   "p_away": 0.2,
+   "p_home": 0.563,
+   "p_draw": 0.236,
+   "p_away": 0.201,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -31,7 +31,7 @@
    "form_away": {
     "form": "DDWWLW",
     "xg_for": 1.37,
-    "xg_against": 1.2,
+    "xg_against": 1.19,
     "goals_for": 9,
     "goals_against": 5
    },
@@ -40,21 +40,21 @@
    "scorers_home": [
     {
      "name": "Thiago",
-     "prob": 0.411,
+     "prob": 0.41,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "Schade",
-     "prob": 0.285,
+     "prob": 0.284,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Anthony",
-     "prob": 0.23,
+     "prob": 0.229,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -63,7 +63,7 @@
    "scorers_away": [
     {
      "name": "Fernandez-Pardo",
-     "prob": 0.287,
+     "prob": 0.307,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -86,7 +86,7 @@
    "assists_home": [
     {
      "name": "Damsgaard",
-     "prob": 0.231,
+     "prob": 0.23,
      "doubt": false
     },
     {
@@ -96,14 +96,14 @@
     },
     {
      "name": "Yarmoliuk",
-     "prob": 0.148,
+     "prob": 0.147,
      "doubt": true
     }
    ],
    "assists_away": [
     {
      "name": "J.Murphy",
-     "prob": 0.119,
+     "prob": 0.116,
      "doubt": false
     },
     {
@@ -348,18 +348,18 @@
    "kickoff": "2026-12-19T15:00:00Z",
    "home": "Man City",
    "away": "Hull City",
-   "xg_home": 1.81,
+   "xg_home": 1.79,
    "xg_away": 1.22,
-   "p_home": 0.505,
-   "p_draw": 0.242,
-   "p_away": 0.253,
+   "p_home": 0.502,
+   "p_draw": 0.243,
+   "p_away": 0.256,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "LDDWDD",
-    "xg_for": 1.95,
+    "xg_for": 1.89,
     "xg_against": 1.35,
     "goals_for": 10,
     "goals_against": 10
@@ -376,7 +376,7 @@
    "scorers_home": [
     {
      "name": "Haaland",
-     "prob": 0.434,
+     "prob": 0.421,
      "doubt": false,
      "pen": true,
      "fav": true
@@ -389,8 +389,8 @@
      "fav": false
     },
     {
-     "name": "Semenyo",
-     "prob": 0.186,
+     "name": "Enzo",
+     "prob": 0.184,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -432,7 +432,7 @@
     },
     {
      "name": "Anderson",
-     "prob": 0.133,
+     "prob": 0.126,
      "doubt": false
     }
    ],
@@ -575,8 +575,8 @@
    "xg_home": 2.51,
    "xg_away": 0.63,
    "p_home": 0.781,
-   "p_draw": 0.151,
-   "p_away": 0.069,
+   "p_draw": 0.15,
+   "p_away": 0.068,
    "pred_home": 3,
    "pred_away": 1,
    "actual": null,
@@ -590,7 +590,7 @@
    },
    "form_away": {
     "form": "LLDLLL",
-    "xg_for": 0.82,
+    "xg_for": 0.81,
     "xg_against": 1.92,
     "goals_for": 4,
     "goals_against": 13
@@ -630,7 +630,7 @@
     },
     {
      "name": "Flemming",
-     "prob": 0.199,
+     "prob": 0.2,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -651,7 +651,7 @@
     },
     {
      "name": "De Cuyper",
-     "prob": 0.278,
+     "prob": 0.279,
      "doubt": false
     },
     {
@@ -668,7 +668,7 @@
     },
     {
      "name": "Enciso",
-     "prob": 0.097,
+     "prob": 0.088,
      "doubt": false
     },
     {
@@ -1021,10 +1021,10 @@
    "home": "Chelsea",
    "away": "Aston Villa",
    "xg_home": 2.48,
-   "xg_away": 1.73,
-   "p_home": 0.539,
+   "xg_away": 1.72,
+   "p_home": 0.542,
    "p_draw": 0.197,
-   "p_away": 0.264,
+   "p_away": 0.262,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -1032,7 +1032,7 @@
    "form_home": {
     "form": "LLLWWD",
     "xg_for": 1.46,
-    "xg_against": 2.0,
+    "xg_against": 1.94,
     "goals_for": 11,
     "goals_against": 12
    },
@@ -1071,21 +1071,21 @@
    "scorers_away": [
     {
      "name": "N.Jackson",
-     "prob": 0.377,
+     "prob": 0.374,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "McGinn",
-     "prob": 0.312,
+     "prob": 0.31,
      "doubt": false,
      "pen": true,
      "fav": false
     },
     {
      "name": "Goretzka",
-     "prob": 0.246,
+     "prob": 0.244,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -1111,17 +1111,17 @@
    "assists_away": [
     {
      "name": "Mbaye",
-     "prob": 0.284,
+     "prob": 0.282,
      "doubt": false
     },
     {
      "name": "Buend\u00eda",
-     "prob": 0.234,
+     "prob": 0.233,
      "doubt": false
     },
     {
      "name": "McGinn",
-     "prob": 0.184,
+     "prob": 0.182,
      "doubt": false
     }
    ]
@@ -1150,7 +1150,7 @@
    "team": "Brentford",
    "opp": "Newcastle",
    "venue": "H",
-   "win": 0.565
+   "win": 0.563
   },
   {
    "team": "Leeds",
@@ -1162,13 +1162,13 @@
    "team": "Chelsea",
    "opp": "Aston Villa",
    "venue": "H",
-   "win": 0.539
+   "win": 0.542
   },
   {
    "team": "Man City",
    "opp": "Hull City",
    "venue": "H",
-   "win": 0.505
+   "win": 0.502
   },
   {
    "team": "Sunderland",
@@ -1210,19 +1210,19 @@
    "team": "Aston Villa",
    "opp": "Chelsea",
    "venue": "A",
-   "win": 0.264
+   "win": 0.262
   },
   {
    "team": "Hull City",
    "opp": "Man City",
    "venue": "A",
-   "win": 0.253
+   "win": 0.256
   },
   {
    "team": "Newcastle",
    "opp": "Brentford",
    "venue": "A",
-   "win": 0.2
+   "win": 0.201
   },
   {
    "team": "Fulham",
@@ -1246,7 +1246,7 @@
    "team": "Ipswich Town",
    "opp": "Brighton",
    "venue": "A",
-   "win": 0.069
+   "win": 0.068
   }
  ],
  "results": {
