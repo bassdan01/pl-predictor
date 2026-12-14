@@ -3236,7 +3236,32 @@
    "Adli",
    "Evanilson"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    4,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "\u00d8degaard",
+     "n": 2
+    },
+    {
+     "name": "Havertz",
+     "n": 1
+    },
+    {
+     "name": "Bruno G.",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Hill",
+     "n": 1
+    }
+   ]
+  }
  },
  "142": {
   "gw": 15,
@@ -3262,7 +3287,28 @@
    "Dewsbury-Hall",
    "Johnson"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Gro\u00df",
+     "n": 1
+    },
+    {
+     "name": "Kostoulas",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Dibling",
+     "n": 1
+    }
+   ]
+  }
  },
  "150": {
   "gw": 15,
@@ -3288,7 +3334,32 @@
    "Gibbs-White",
    "Igor Jesus"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    2
+   ],
+   "scorers_home": [
+    {
+     "name": "O'Nien",
+     "n": 1
+    },
+    {
+     "name": "Isidor",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Delap",
+     "n": 1
+    },
+    {
+     "name": "Ndoye",
+     "n": 1
+    }
+   ]
+  }
  },
  "143": {
   "gw": 15,
@@ -3314,7 +3385,27 @@
    "McGinn",
    "Goretzka"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    6
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "N.Jackson",
+     "n": 3
+    },
+    {
+     "name": "Alysson",
+     "n": 2
+    },
+    {
+     "name": "Manzambi",
+     "n": 1
+    }
+   ]
+  }
  },
  "144": {
   "gw": 15,
@@ -3340,7 +3431,24 @@
    "Dorgu",
    "Mbeumo"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Mateta",
+     "n": 2
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Mbeumo",
+     "n": 1
+    }
+   ]
+  }
  },
  "146": {
   "gw": 15,
@@ -3378,9 +3486,9 @@
    1
   ],
   "p": [
-   0.563,
-   0.236,
-   0.201
+   0.555,
+   0.24,
+   0.204
   ],
   "scorers_home": [
    "Thiago",
@@ -3400,18 +3508,18 @@
   "home": "Bournemouth",
   "away": "Coventry City",
   "pred": [
-   2,
+   3,
    1
   ],
   "p": [
-   0.696,
-   0.182,
-   0.122
+   0.719,
+   0.162,
+   0.119
   ],
   "scorers_home": [
    "Kroupi.Jr",
-   "Adli",
-   "Evanilson"
+   "Evanilson",
+   "Adli"
   ],
   "scorers_away": [
    "Thomas-Asante",
@@ -3426,13 +3534,13 @@
   "home": "Leeds",
   "away": "Fulham",
   "pred": [
-   2,
-   1
+   1,
+   0
   ],
   "p": [
-   0.558,
-   0.271,
-   0.171
+   0.552,
+   0.275,
+   0.173
   ],
   "scorers_home": [
    "Calvert-Lewin",
@@ -3456,9 +3564,9 @@
    1
   ],
   "p": [
-   0.502,
-   0.243,
-   0.256
+   0.497,
+   0.246,
+   0.257
   ],
   "scorers_home": [
    "Haaland",
@@ -3482,9 +3590,9 @@
    0
   ],
   "p": [
-   0.41,
-   0.308,
-   0.283
+   0.401,
+   0.311,
+   0.289
   ],
   "scorers_home": [
    "Isak",
@@ -3508,14 +3616,14 @@
    1
   ],
   "p": [
-   0.781,
-   0.15,
-   0.068
+   0.79,
+   0.144,
+   0.066
   ],
   "scorers_home": [
    "Hinshelwood",
    "Kostoulas",
-   "Georginio"
+   "Gro\u00df"
   ],
   "scorers_away": [
    "Akpom",
@@ -3530,18 +3638,18 @@
   "home": "Nott'm Forest",
   "away": "Everton",
   "pred": [
-   1,
-   0
+   2,
+   1
   ],
   "p": [
-   0.442,
-   0.277,
-   0.281
+   0.438,
+   0.261,
+   0.301
   ],
   "scorers_home": [
    "Wood",
    "Gibbs-White",
-   "Igor Jesus"
+   "Ndoye"
   ],
   "scorers_away": [
    "Barry",
@@ -3560,18 +3668,18 @@
    1
   ],
   "p": [
-   0.455,
-   0.259,
-   0.286
+   0.466,
+   0.241,
+   0.293
   ],
   "scorers_home": [
    "Brobbey",
    "Isidor",
-   "Fofana"
+   "O'Nien"
   ],
   "scorers_away": [
-   "Nketiah",
    "Mateta",
+   "Nketiah",
    "Strand Larsen"
   ],
   "actual": null
@@ -3586,19 +3694,19 @@
    1
   ],
   "p": [
-   0.748,
-   0.155,
-   0.097
+   0.8,
+   0.124,
+   0.076
   ],
   "scorers_home": [
    "Gy\u00f6keres",
    "Eze",
-   "Merino"
+   "Havertz"
   ],
   "scorers_away": [
-   "Mount",
+   "Mbeumo",
    "Dorgu",
-   "Mbeumo"
+   "Mount"
   ],
   "actual": null
  },
@@ -3612,9 +3720,9 @@
    1
   ],
   "p": [
-   0.542,
-   0.197,
-   0.262
+   0.437,
+   0.204,
+   0.359
   ],
   "scorers_home": [
    "Emegha",
@@ -3623,8 +3731,8 @@
   ],
   "scorers_away": [
    "N.Jackson",
-   "McGinn",
-   "Goretzka"
+   "Alysson",
+   "Manzambi"
   ],
   "actual": null
  }
