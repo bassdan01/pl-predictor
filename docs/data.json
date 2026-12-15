@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T23:52:35+00:00",
+ "generated": "2026-12-15T17:36:10+00:00",
  "gameweek": 16,
  "gameweek_name": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -348,11 +348,11 @@
    "kickoff": "2026-12-19T15:00:00Z",
    "home": "Man City",
    "away": "Hull City",
-   "xg_home": 1.73,
+   "xg_home": 1.72,
    "xg_away": 1.28,
-   "p_home": 0.475,
+   "p_home": 0.472,
    "p_draw": 0.247,
-   "p_away": 0.278,
+   "p_away": 0.28,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -367,7 +367,7 @@
    "form_away": {
     "form": "LWWDWW",
     "xg_for": 1.27,
-    "xg_against": 1.48,
+    "xg_against": 1.47,
     "goals_for": 10,
     "goals_against": 4
    },
@@ -376,21 +376,21 @@
    "scorers_home": [
     {
      "name": "Haaland",
-     "prob": 0.41,
+     "prob": 0.408,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "Foden",
-     "prob": 0.19,
+     "prob": 0.189,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Enzo",
-     "prob": 0.178,
+     "prob": 0.177,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -406,14 +406,14 @@
     },
     {
      "name": "McBurnie",
-     "prob": 0.347,
+     "prob": 0.351,
      "doubt": true,
      "pen": true,
      "fav": false
     },
     {
      "name": "Belloumi",
-     "prob": 0.295,
+     "prob": 0.294,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -448,8 +448,8 @@
      "doubt": false
     },
     {
-     "name": "Thomas",
-     "prob": 0.077,
+     "name": "Giles",
+     "prob": 0.081,
      "doubt": false
     }
    ]
@@ -462,9 +462,9 @@
    "away": "Spurs",
    "xg_home": 1.32,
    "xg_away": 0.89,
-   "p_home": 0.458,
+   "p_home": 0.46,
    "p_draw": 0.295,
-   "p_away": 0.247,
+   "p_away": 0.246,
    "pred_home": 1,
    "pred_away": 0,
    "actual": null,
@@ -478,8 +478,8 @@
    },
    "form_away": {
     "form": "LWWDDL",
-    "xg_for": 1.42,
-    "xg_against": 1.04,
+    "xg_for": 1.4,
+    "xg_against": 1.05,
     "goals_for": 6,
     "goals_against": 5
    },
@@ -488,7 +488,7 @@
    "scorers_home": [
     {
      "name": "Isak",
-     "prob": 0.327,
+     "prob": 0.328,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -511,7 +511,7 @@
    "scorers_away": [
     {
      "name": "Maddison",
-     "prob": 0.265,
+     "prob": 0.262,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -525,7 +525,7 @@
     },
     {
      "name": "Williams-Barnett",
-     "prob": 0.201,
+     "prob": 0.199,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -534,7 +534,7 @@
    "assists_home": [
     {
      "name": "Ngumoha",
-     "prob": 0.287,
+     "prob": 0.288,
      "doubt": false
     },
     {
@@ -544,7 +544,7 @@
     },
     {
      "name": "Wirtz",
-     "prob": 0.211,
+     "prob": 0.212,
      "doubt": false
     }
    ],
@@ -1162,7 +1162,7 @@
    "team": "Man City",
    "opp": "Hull City",
    "venue": "H",
-   "win": 0.475
+   "win": 0.472
   },
   {
    "team": "Sunderland",
@@ -1174,7 +1174,7 @@
    "team": "Liverpool",
    "opp": "Spurs",
    "venue": "H",
-   "win": 0.458
+   "win": 0.46
   },
   {
    "team": "Nott'm Forest",
@@ -1210,13 +1210,13 @@
    "team": "Hull City",
    "opp": "Man City",
    "venue": "A",
-   "win": 0.278
+   "win": 0.28
   },
   {
    "team": "Spurs",
    "opp": "Liverpool",
    "venue": "A",
-   "win": 0.247
+   "win": 0.246
   },
   {
    "team": "Newcastle",
