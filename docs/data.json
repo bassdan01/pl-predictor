@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T03:52:48+00:00",
+ "generated": "2026-12-17T12:03:58+00:00",
  "gameweek": 16,
  "gameweek_name": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -874,13 +874,13 @@
      "doubt": false
     },
     {
-     "name": "Talbi",
-     "prob": 0.12,
-     "doubt": true
-    },
-    {
      "name": "Mukiele",
      "prob": 0.1,
+     "doubt": false
+    },
+    {
+     "name": "Meunier",
+     "prob": 0.072,
      "doubt": false
     }
    ],
