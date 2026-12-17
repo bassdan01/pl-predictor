@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:03:58+00:00",
+ "generated": "2026-12-17T21:37:08+00:00",
  "gameweek": 16,
  "gameweek_name": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -265,7 +265,7 @@
     {
      "name": "Calvert-Lewin",
      "prob": 0.397,
-     "doubt": false,
+     "doubt": true,
      "pen": true,
      "fav": true
     },
@@ -300,9 +300,9 @@
      "fav": false
     },
     {
-     "name": "Palacios",
-     "prob": 0.118,
-     "doubt": false,
+     "name": "Larsson",
+     "prob": 0.205,
+     "doubt": true,
      "pen": false,
      "fav": false
     }
@@ -405,15 +405,15 @@
      "fav": true
     },
     {
-     "name": "McBurnie",
-     "prob": 0.351,
-     "doubt": true,
-     "pen": true,
+     "name": "Belloumi",
+     "prob": 0.294,
+     "doubt": false,
+     "pen": false,
      "fav": false
     },
     {
-     "name": "Belloumi",
-     "prob": 0.294,
+     "name": "Cho",
+     "prob": 0.169,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -1047,8 +1047,8 @@
    "injured_away": 0,
    "scorers_home": [
     {
-     "name": "Emegha",
-     "prob": 0.633,
+     "name": "Jo\u00e3o Pedro",
+     "prob": 0.318,
      "doubt": true,
      "pen": false,
      "fav": true
