@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T03:10:01+00:00",
+ "generated": "2026-12-18T11:45:24+00:00",
  "gameweek": 16,
  "gameweek_name": "Gameweek 16",
  "deadline": "2026-12-19T11:00:00Z",
@@ -837,10 +837,10 @@
      "fav": false
     },
     {
-     "name": "O'Nien",
-     "prob": 0.188,
-     "doubt": false,
-     "pen": false,
+     "name": "E.Le F\u00e9e",
+     "prob": 0.369,
+     "doubt": true,
+     "pen": true,
      "fav": false
     }
    ],
@@ -874,13 +874,13 @@
      "doubt": false
     },
     {
-     "name": "Mukiele",
-     "prob": 0.1,
-     "doubt": false
+     "name": "E.Le F\u00e9e",
+     "prob": 0.138,
+     "doubt": true
     },
     {
-     "name": "Meunier",
-     "prob": 0.072,
+     "name": "Mukiele",
+     "prob": 0.1,
      "doubt": false
     }
    ],
