@@ -3512,7 +3512,32 @@
    "Barnes",
    "Willock"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    4
+   ],
+   "scorers_home": [
+    {
+     "name": "O.Dango",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Barnes",
+     "n": 2
+    },
+    {
+     "name": "Joelinton",
+     "n": 1
+    },
+    {
+     "name": "Fernandez-Pardo",
+     "n": 1
+    }
+   ]
+  }
  },
  "152": {
   "gw": 16,
@@ -3745,6 +3770,266 @@
    "N.Jackson",
    "Alysson",
    "Manzambi"
+  ],
+  "actual": null
+ },
+ "161": {
+  "gw": 17,
+  "kickoff": "2026-12-26T12:30:00Z",
+  "home": "Aston Villa",
+  "away": "Leeds",
+  "pred": [
+   1,
+   0
+  ],
+  "p": [
+   0.38,
+   0.28,
+   0.34
+  ],
+  "scorers_home": [
+   "N.Jackson",
+   "Alysson",
+   "Manzambi"
+  ],
+  "scorers_away": [
+   "Calvert-Lewin",
+   "Nmecha",
+   "Tanaka"
+  ],
+  "actual": null
+ },
+ "164": {
+  "gw": 17,
+  "kickoff": "2026-12-26T15:00:00Z",
+  "home": "Everton",
+  "away": "Sunderland",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.496,
+   0.264,
+   0.24
+  ],
+  "scorers_home": [
+   "Barry",
+   "Dewsbury-Hall",
+   "Johnson"
+  ],
+  "scorers_away": [
+   "Brobbey",
+   "Isidor",
+   "E.Le F\u00e9e"
+  ],
+  "actual": null
+ },
+ "165": {
+  "gw": 17,
+  "kickoff": "2026-12-26T15:00:00Z",
+  "home": "Fulham",
+  "away": "Brighton",
+  "pred": [
+   1,
+   2
+  ],
+  "p": [
+   0.209,
+   0.271,
+   0.52
+  ],
+  "scorers_home": [
+   "Muniz",
+   "Gonzalo",
+   "Larsson"
+  ],
+  "scorers_away": [
+   "Hinshelwood",
+   "Kostoulas",
+   "Gro\u00df"
+  ],
+  "actual": null
+ },
+ "167": {
+  "gw": 17,
+  "kickoff": "2026-12-26T15:00:00Z",
+  "home": "Ipswich Town",
+  "away": "Brentford",
+  "pred": [
+   1,
+   2
+  ],
+  "p": [
+   0.17,
+   0.203,
+   0.628
+  ],
+  "scorers_home": [
+   "Akpom",
+   "Flemming",
+   "Clarke"
+  ],
+  "scorers_away": [
+   "Thiago",
+   "Schade",
+   "Anthony"
+  ],
+  "actual": null
+ },
+ "170": {
+  "gw": 17,
+  "kickoff": "2026-12-26T15:00:00Z",
+  "home": "Spurs",
+  "away": "Bournemouth",
+  "pred": [
+   1,
+   0
+  ],
+  "p": [
+   0.462,
+   0.271,
+   0.267
+  ],
+  "scorers_home": [
+   "Maddison",
+   "Solanke",
+   "Tonali"
+  ],
+  "scorers_away": [
+   "Kroupi.Jr",
+   "Evanilson",
+   "Kluivert"
+  ],
+  "actual": null
+ },
+ "166": {
+  "gw": 17,
+  "kickoff": "2026-12-26T17:30:00Z",
+  "home": "Hull City",
+  "away": "Liverpool",
+  "pred": [
+   1,
+   0
+  ],
+  "p": [
+   0.429,
+   0.285,
+   0.286
+  ],
+  "scorers_home": [
+   "Gelhardt",
+   "Belloumi",
+   "Cho"
+  ],
+  "scorers_away": [
+   "Isak",
+   "Barcola",
+   "Koumas"
+  ],
+  "actual": null
+ },
+ "169": {
+  "gw": 17,
+  "kickoff": "2026-12-26T20:00:00Z",
+  "home": "Newcastle",
+  "away": "Man City",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.419,
+   0.239,
+   0.343
+  ],
+  "scorers_home": [
+   "Barnes",
+   "Fernandez-Pardo",
+   "Willock"
+  ],
+  "scorers_away": [
+   "Haaland",
+   "Foden",
+   "Enzo"
+  ],
+  "actual": null
+ },
+ "162": {
+  "gw": 17,
+  "kickoff": "2026-12-27T14:00:00Z",
+  "home": "Coventry City",
+  "away": "Chelsea",
+  "pred": [
+   1,
+   3
+  ],
+  "p": [
+   0.189,
+   0.178,
+   0.633
+  ],
+  "scorers_home": [
+   "Thomas-Asante",
+   "Rudoni",
+   "Simms"
+  ],
+  "scorers_away": [
+   "Jo\u00e3o Pedro",
+   "Barco",
+   "Colwill"
+  ],
+  "actual": null
+ },
+ "168": {
+  "gw": 17,
+  "kickoff": "2026-12-27T16:30:00Z",
+  "home": "Man Utd",
+  "away": "Nott'm Forest",
+  "pred": [
+   1,
+   2
+  ],
+  "p": [
+   0.378,
+   0.237,
+   0.385
+  ],
+  "scorers_home": [
+   "Mbeumo",
+   "Dorgu",
+   "Mount"
+  ],
+  "scorers_away": [
+   "Gibbs-White",
+   "Ndoye",
+   "Delap"
+  ],
+  "actual": null
+ },
+ "163": {
+  "gw": 17,
+  "kickoff": "2026-12-27T19:00:00Z",
+  "home": "Crystal Palace",
+  "away": "Arsenal",
+  "pred": [
+   1,
+   3
+  ],
+  "p": [
+   0.143,
+   0.174,
+   0.683
+  ],
+  "scorers_home": [
+   "Mateta",
+   "Nketiah",
+   "Strand Larsen"
+  ],
+  "scorers_away": [
+   "Gy\u00f6keres",
+   "Eze",
+   "Havertz"
   ],
   "actual": null
  }
