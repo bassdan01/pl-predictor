@@ -3563,7 +3563,24 @@
    "Rudoni",
    "Simms"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Silva",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Sakamoto",
+     "n": 1
+    }
+   ]
+  }
  },
  "156": {
   "gw": 16,
@@ -3589,7 +3606,23 @@
    "Gonzalo",
    "Larsson"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    3,
+    0
+   ],
+   "scorers_home": [
+    {
+     "name": "Calvert-Lewin",
+     "n": 2
+    },
+    {
+     "name": "James",
+     "n": 1
+    }
+   ],
+   "scorers_away": []
+  }
  },
  "158": {
   "gw": 16,
@@ -3615,7 +3648,24 @@
    "Belloumi",
    "Cho"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Haaland",
+     "n": 2
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Ansah",
+     "n": 1
+    }
+   ]
+  }
  },
  "157": {
   "gw": 16,
@@ -3641,7 +3691,24 @@
    "Solanke",
    "Tonali"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Gakpo",
+     "n": 2
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Maddison",
+     "n": 1
+    }
+   ]
+  }
  },
  "154": {
   "gw": 16,
@@ -3779,13 +3846,13 @@
   "home": "Aston Villa",
   "away": "Leeds",
   "pred": [
-   1,
-   0
+   0,
+   1
   ],
   "p": [
-   0.38,
-   0.28,
-   0.34
+   0.308,
+   0.271,
+   0.422
   ],
   "scorers_home": [
    "N.Jackson",
@@ -3794,8 +3861,8 @@
   ],
   "scorers_away": [
    "Calvert-Lewin",
-   "Nmecha",
-   "Tanaka"
+   "James",
+   "Nmecha"
   ],
   "actual": null
  },
@@ -3809,9 +3876,9 @@
    1
   ],
   "p": [
-   0.496,
+   0.501,
    0.264,
-   0.24
+   0.234
   ],
   "scorers_home": [
    "Barry",
@@ -3835,9 +3902,9 @@
    2
   ],
   "p": [
-   0.209,
-   0.271,
-   0.52
+   0.154,
+   0.237,
+   0.609
   ],
   "scorers_home": [
    "Muniz",
@@ -3861,9 +3928,9 @@
    2
   ],
   "p": [
-   0.17,
-   0.203,
-   0.628
+   0.186,
+   0.211,
+   0.603
   ],
   "scorers_home": [
    "Akpom",
@@ -3883,23 +3950,23 @@
   "home": "Spurs",
   "away": "Bournemouth",
   "pred": [
-   1,
-   0
+   2,
+   1
   ],
   "p": [
-   0.462,
-   0.271,
-   0.267
+   0.465,
+   0.269,
+   0.266
   ],
   "scorers_home": [
-   "Maddison",
    "Solanke",
+   "Maddison",
    "Tonali"
   ],
   "scorers_away": [
    "Kroupi.Jr",
-   "Evanilson",
-   "Kluivert"
+   "Brooks",
+   "Evanilson"
   ],
   "actual": null
  },
@@ -3913,9 +3980,9 @@
    0
   ],
   "p": [
-   0.429,
+   0.388,
    0.285,
-   0.286
+   0.327
   ],
   "scorers_home": [
    "Gelhardt",
@@ -3939,9 +4006,9 @@
    1
   ],
   "p": [
-   0.419,
-   0.239,
-   0.343
+   0.386,
+   0.242,
+   0.372
   ],
   "scorers_home": [
    "Barnes",
@@ -3950,8 +4017,8 @@
   ],
   "scorers_away": [
    "Haaland",
-   "Foden",
-   "Enzo"
+   "Ndiaye",
+   "Semenyo"
   ],
   "actual": null
  },
@@ -3961,13 +4028,13 @@
   "home": "Coventry City",
   "away": "Chelsea",
   "pred": [
-   1,
+   2,
    3
   ],
   "p": [
-   0.189,
-   0.178,
-   0.633
+   0.214,
+   0.19,
+   0.596
   ],
   "scorers_home": [
    "Thomas-Asante",
@@ -3991,9 +4058,9 @@
    2
   ],
   "p": [
-   0.378,
-   0.237,
-   0.385
+   0.381,
+   0.238,
+   0.381
   ],
   "scorers_home": [
    "Mbeumo",
@@ -4017,9 +4084,9 @@
    3
   ],
   "p": [
-   0.143,
-   0.174,
-   0.683
+   0.152,
+   0.18,
+   0.668
   ],
   "scorers_home": [
    "Mateta",
@@ -4029,7 +4096,7 @@
   "scorers_away": [
    "Gy\u00f6keres",
    "Eze",
-   "Havertz"
+   "Merino"
   ],
   "actual": null
  }
