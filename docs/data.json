@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T02:48:30+00:00",
+ "generated": "2026-12-20T11:22:38+00:00",
  "gameweek": 17,
  "gameweek_name": "Gameweek 17",
  "deadline": "2026-12-26T11:00:00Z",
@@ -460,19 +460,19 @@
    "kickoff": "2026-12-26T15:00:00Z",
    "home": "Spurs",
    "away": "Bournemouth",
-   "xg_home": 1.51,
+   "xg_home": 1.5,
    "xg_away": 1.08,
-   "p_home": 0.465,
-   "p_draw": 0.269,
-   "p_away": 0.266,
-   "pred_home": 2,
-   "pred_away": 1,
+   "p_home": 0.462,
+   "p_draw": 0.271,
+   "p_away": 0.267,
+   "pred_home": 1,
+   "pred_away": 0,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "WWDDLL",
-    "xg_for": 1.53,
-    "xg_against": 1.0,
+    "xg_for": 1.5,
+    "xg_against": 0.99,
     "goals_for": 7,
     "goals_against": 6
    },
@@ -488,14 +488,14 @@
    "scorers_home": [
     {
      "name": "Solanke",
-     "prob": 0.361,
+     "prob": 0.36,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "Maddison",
-     "prob": 0.306,
+     "prob": 0.289,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -511,7 +511,7 @@
    "scorers_away": [
     {
      "name": "Kroupi.Jr",
-     "prob": 0.371,
+     "prob": 0.37,
      "doubt": false,
      "pen": true,
      "fav": true
@@ -525,7 +525,7 @@
     },
     {
      "name": "Evanilson",
-     "prob": 0.23,
+     "prob": 0.229,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -556,12 +556,12 @@
     },
     {
      "name": "Tavernier",
-     "prob": 0.172,
+     "prob": 0.171,
      "doubt": false
     },
     {
      "name": "Adli",
-     "prob": 0.163,
+     "prob": 0.162,
      "doubt": false
     }
    ]
@@ -572,11 +572,11 @@
    "kickoff": "2026-12-26T17:30:00Z",
    "home": "Hull City",
    "away": "Liverpool",
-   "xg_home": 1.3,
+   "xg_home": 1.29,
    "xg_away": 1.17,
-   "p_home": 0.388,
-   "p_draw": 0.284,
-   "p_away": 0.328,
+   "p_home": 0.385,
+   "p_draw": 0.285,
+   "p_away": 0.33,
    "pred_home": 1,
    "pred_away": 0,
    "actual": null,
@@ -590,8 +590,8 @@
    },
    "form_away": {
     "form": "WDWLDW",
-    "xg_for": 2.25,
-    "xg_against": 1.27,
+    "xg_for": 2.24,
+    "xg_against": 1.24,
     "goals_for": 9,
     "goals_against": 6
    },
@@ -600,21 +600,21 @@
    "scorers_home": [
     {
      "name": "Gelhardt",
-     "prob": 0.371,
+     "prob": 0.369,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Belloumi",
-     "prob": 0.231,
+     "prob": 0.229,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Cho",
-     "prob": 0.144,
+     "prob": 0.143,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -623,7 +623,7 @@
    "scorers_away": [
     {
      "name": "Isak",
-     "prob": 0.348,
+     "prob": 0.346,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -646,12 +646,12 @@
    "assists_home": [
     {
      "name": "Cho",
-     "prob": 0.098,
+     "prob": 0.097,
      "doubt": false
     },
     {
      "name": "Belloumi",
-     "prob": 0.092,
+     "prob": 0.091,
      "doubt": false
     },
     {
@@ -1162,7 +1162,7 @@
    "team": "Spurs",
    "opp": "Bournemouth",
    "venue": "H",
-   "win": 0.465
+   "win": 0.462
   },
   {
    "team": "Leeds",
@@ -1171,16 +1171,16 @@
    "win": 0.422
   },
   {
-   "team": "Hull City",
-   "opp": "Liverpool",
-   "venue": "H",
-   "win": 0.388
-  },
-  {
    "team": "Newcastle",
    "opp": "Man City",
    "venue": "H",
    "win": 0.386
+  },
+  {
+   "team": "Hull City",
+   "opp": "Liverpool",
+   "venue": "H",
+   "win": 0.385
   },
   {
    "team": "Man Utd",
@@ -1204,7 +1204,7 @@
    "team": "Liverpool",
    "opp": "Hull City",
    "venue": "A",
-   "win": 0.328
+   "win": 0.33
   },
   {
    "team": "Aston Villa",
@@ -1216,7 +1216,7 @@
    "team": "Bournemouth",
    "opp": "Spurs",
    "venue": "A",
-   "win": 0.266
+   "win": 0.267
   },
   {
    "team": "Sunderland",
