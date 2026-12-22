@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T04:50:19+00:00",
+ "generated": "2026-12-22T13:10:55+00:00",
  "gameweek": 17,
  "gameweek_name": "Gameweek 17",
  "deadline": "2026-12-26T11:00:00Z",
@@ -13,18 +13,18 @@
    "home": "Aston Villa",
    "away": "Leeds",
    "xg_home": 1.17,
-   "xg_away": 1.24,
-   "p_home": 0.339,
+   "xg_away": 1.26,
+   "p_home": 0.335,
    "p_draw": 0.288,
-   "p_away": 0.373,
+   "p_away": 0.378,
    "pred_home": 0,
    "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "DDWDWW",
-    "xg_for": 1.96,
-    "xg_against": 0.96,
+    "xg_for": 1.94,
+    "xg_against": 1.01,
     "goals_for": 15,
     "goals_against": 6
    },
@@ -40,14 +40,14 @@
    "scorers_home": [
     {
      "name": "N.Jackson",
-     "prob": 0.245,
+     "prob": 0.246,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Alysson",
-     "prob": 0.22,
+     "prob": 0.207,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -63,21 +63,21 @@
    "scorers_away": [
     {
      "name": "Calvert-Lewin",
-     "prob": 0.475,
+     "prob": 0.479,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "James",
-     "prob": 0.386,
+     "prob": 0.389,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
-     "name": "Bogle",
-     "prob": 0.144,
+     "name": "Nmecha",
+     "prob": 0.146,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -91,7 +91,7 @@
     },
     {
      "name": "Manzambi",
-     "prob": 0.131,
+     "prob": 0.12,
      "doubt": false
     },
     {
@@ -103,17 +103,17 @@
    "assists_away": [
     {
      "name": "James",
-     "prob": 0.316,
+     "prob": 0.319,
      "doubt": false
     },
     {
      "name": "Wilson",
-     "prob": 0.203,
+     "prob": 0.205,
      "doubt": false
     },
     {
      "name": "Bard",
-     "prob": 0.144,
+     "prob": 0.146,
      "doubt": false
     }
    ]
@@ -796,11 +796,11 @@
    "kickoff": "2026-12-27T14:00:00Z",
    "home": "Coventry City",
    "away": "Chelsea",
-   "xg_home": 1.46,
-   "xg_away": 2.32,
-   "p_home": 0.231,
-   "p_draw": 0.204,
-   "p_away": 0.565,
+   "xg_home": 1.45,
+   "xg_away": 2.35,
+   "p_home": 0.227,
+   "p_draw": 0.202,
+   "p_away": 0.57,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
@@ -814,8 +814,8 @@
    },
    "form_away": {
     "form": "LLWWDL",
-    "xg_for": 1.54,
-    "xg_against": 1.8,
+    "xg_for": 1.59,
+    "xg_against": 1.78,
     "goals_for": 11,
     "goals_against": 13
    },
@@ -824,21 +824,21 @@
    "scorers_home": [
     {
      "name": "Thomas-Asante",
-     "prob": 0.465,
+     "prob": 0.463,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Rudoni",
-     "prob": 0.227,
+     "prob": 0.226,
      "doubt": false,
      "pen": true,
      "fav": false
     },
     {
      "name": "Simms",
-     "prob": 0.187,
+     "prob": 0.186,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -846,15 +846,15 @@
    ],
    "scorers_away": [
     {
-     "name": "Jo\u00e3o Pedro",
-     "prob": 0.4,
+     "name": "Barco",
+     "prob": 0.429,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
-     "name": "Barco",
-     "prob": 0.381,
+     "name": "Jo\u00e3o Pedro",
+     "prob": 0.393,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -875,19 +875,19 @@
     },
     {
      "name": "Hamer",
-     "prob": 0.162,
+     "prob": 0.161,
      "doubt": false
     },
     {
      "name": "Torp",
-     "prob": 0.124,
+     "prob": 0.123,
      "doubt": false
     }
    ],
    "assists_away": [
     {
      "name": "Neto",
-     "prob": 0.298,
+     "prob": 0.299,
      "doubt": false
     },
     {
@@ -1150,7 +1150,7 @@
    "team": "Chelsea",
    "opp": "Coventry City",
    "venue": "A",
-   "win": 0.565
+   "win": 0.57
   },
   {
    "team": "Everton",
@@ -1186,7 +1186,7 @@
    "team": "Leeds",
    "opp": "Aston Villa",
    "venue": "A",
-   "win": 0.373
+   "win": 0.378
   },
   {
    "team": "Nott'm Forest",
@@ -1204,7 +1204,7 @@
    "team": "Aston Villa",
    "opp": "Leeds",
    "venue": "H",
-   "win": 0.339
+   "win": 0.335
   },
   {
    "team": "Liverpool",
@@ -1228,7 +1228,7 @@
    "team": "Coventry City",
    "opp": "Chelsea",
    "venue": "H",
-   "win": 0.231
+   "win": 0.227
   },
   {
    "team": "Crystal Palace",

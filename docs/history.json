@@ -3949,9 +3949,9 @@
    1
   ],
   "p": [
-   0.339,
+   0.335,
    0.288,
-   0.373
+   0.378
   ],
   "scorers_home": [
    "N.Jackson",
@@ -3961,7 +3961,7 @@
   "scorers_away": [
    "Calvert-Lewin",
    "James",
-   "Bogle"
+   "Nmecha"
   ],
   "actual": null
  },
@@ -4131,9 +4131,9 @@
    2
   ],
   "p": [
-   0.231,
-   0.204,
-   0.565
+   0.227,
+   0.202,
+   0.57
   ],
   "scorers_home": [
    "Thomas-Asante",
@@ -4141,8 +4141,8 @@
    "Simms"
   ],
   "scorers_away": [
-   "Jo\u00e3o Pedro",
    "Barco",
+   "Jo\u00e3o Pedro",
    "Palmer"
   ],
   "actual": null
