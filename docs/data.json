@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:52:16+00:00",
+ "generated": "2026-12-23T22:24:29+00:00",
  "gameweek": 17,
  "gameweek_name": "Gameweek 17",
  "deadline": "2026-12-26T11:00:00Z",
@@ -174,24 +174,24 @@
    ],
    "scorers_away": [
     {
-     "name": "Brobbey",
-     "prob": 0.37,
-     "doubt": true,
-     "pen": false,
-     "fav": true
-    },
-    {
      "name": "Isidor",
      "prob": 0.364,
      "doubt": true,
      "pen": false,
-     "fav": false
+     "fav": true
     },
     {
      "name": "E.Le F\u00e9e",
      "prob": 0.2,
      "doubt": true,
      "pen": true,
+     "fav": false
+    },
+    {
+     "name": "Diarra",
+     "prob": 0.163,
+     "doubt": false,
+     "pen": false,
      "fav": false
     }
    ],
@@ -832,7 +832,7 @@
     {
      "name": "Rudoni",
      "prob": 0.226,
-     "doubt": false,
+     "doubt": true,
      "pen": true,
      "fav": false
     },
@@ -871,7 +871,7 @@
     {
      "name": "Rudoni",
      "prob": 0.193,
-     "doubt": false
+     "doubt": true
     },
     {
      "name": "Hamer",
@@ -1003,13 +1003,13 @@
      "doubt": false
     },
     {
-     "name": "Schlager",
-     "prob": 0.118,
-     "doubt": false
+     "name": "McAtee",
+     "prob": 0.152,
+     "doubt": true
     },
     {
-     "name": "Aina",
-     "prob": 0.101,
+     "name": "Schlager",
+     "prob": 0.118,
      "doubt": false
     }
    ]
@@ -1047,22 +1047,22 @@
    "injured_away": 0,
    "scorers_home": [
     {
-     "name": "Mateta",
-     "prob": 0.478,
-     "doubt": true,
-     "pen": true,
-     "fav": true
-    },
-    {
      "name": "Nketiah",
      "prob": 0.307,
      "doubt": false,
      "pen": false,
-     "fav": false
+     "fav": true
     },
     {
      "name": "Strand Larsen",
      "prob": 0.268,
+     "doubt": true,
+     "pen": false,
+     "fav": false
+    },
+    {
+     "name": "Osorio",
+     "prob": 0.189,
      "doubt": false,
      "pen": false,
      "fav": false
