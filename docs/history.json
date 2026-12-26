@@ -3963,7 +3963,19 @@
    "James",
    "Nmecha"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    2,
+    0
+   ],
+   "scorers_home": [
+    {
+     "name": "N.Jackson",
+     "n": 1
+    }
+   ],
+   "scorers_away": []
+  }
  },
  "164": {
   "gw": 17,
@@ -3989,7 +4001,23 @@
    "E.Le F\u00e9e",
    "Diarra"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    2
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Sadiki",
+     "n": 1
+    },
+    {
+     "name": "N.Angulo",
+     "n": 1
+    }
+   ]
+  }
  },
  "165": {
   "gw": 17,
@@ -4015,7 +4043,27 @@
    "Kostoulas",
    "Gomez"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    4
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Hinshelwood",
+     "n": 2
+    },
+    {
+     "name": "Ayari",
+     "n": 1
+    },
+    {
+     "name": "Kostoulas",
+     "n": 1
+    }
+   ]
+  }
  },
  "167": {
   "gw": 17,
@@ -4041,7 +4089,14 @@
    "Schade",
    "Anthony"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    0
+   ],
+   "scorers_home": [],
+   "scorers_away": []
+  }
  },
  "170": {
   "gw": 17,
@@ -4067,7 +4122,19 @@
    "Brooks",
    "Evanilson"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    0
+   ],
+   "scorers_home": [
+    {
+     "name": "Maddison",
+     "n": 1
+    }
+   ],
+   "scorers_away": []
+  }
  },
  "166": {
   "gw": 17,
@@ -4093,7 +4160,24 @@
    "Barcola",
    "Koumas"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Egan",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Mac Allister",
+     "n": 1
+    }
+   ]
+  }
  },
  "169": {
   "gw": 17,
@@ -4205,13 +4289,13 @@
   "home": "Hull City",
   "away": "Leeds",
   "pred": [
-   0,
-   1
+   1,
+   0
   ],
   "p": [
-   0.302,
-   0.314,
-   0.384
+   0.344,
+   0.315,
+   0.341
   ],
   "scorers_home": [
    "Gelhardt",
@@ -4221,7 +4305,7 @@
   "scorers_away": [
    "Calvert-Lewin",
    "James",
-   "Bogle"
+   "Nmecha"
   ],
   "actual": null
  },
@@ -4235,19 +4319,19 @@
    1
   ],
   "p": [
-   0.252,
-   0.294,
-   0.454
+   0.192,
+   0.281,
+   0.526
   ],
   "scorers_home": [
-   "Solanke",
    "Maddison",
+   "Solanke",
    "Williams-Barnett"
   ],
   "scorers_away": [
+   "Minteh",
    "Hinshelwood",
-   "Kostoulas",
-   "Gomez"
+   "Kostoulas"
   ],
   "actual": null
  },
@@ -4261,9 +4345,9 @@
    2
   ],
   "p": [
-   0.205,
-   0.212,
-   0.583
+   0.19,
+   0.21,
+   0.6
   ],
   "scorers_home": [
    "Barry",
@@ -4287,9 +4371,9 @@
    2
   ],
   "p": [
-   0.169,
-   0.198,
-   0.634
+   0.188,
+   0.219,
+   0.593
   ],
   "scorers_home": [
    "Thomas-Asante",
@@ -4313,9 +4397,9 @@
    2
   ],
   "p": [
-   0.321,
-   0.226,
-   0.454
+   0.339,
+   0.235,
+   0.425
   ],
   "scorers_home": [
    "Nketiah",
@@ -4325,7 +4409,7 @@
   "scorers_away": [
    "Kroupi.Jr",
    "Brooks",
-   "Evanilson"
+   "Adli"
   ],
   "actual": null
  },
@@ -4339,14 +4423,14 @@
    2
   ],
   "p": [
-   0.187,
-   0.223,
-   0.59
+   0.141,
+   0.196,
+   0.662
   ],
   "scorers_home": [
-   "Muniz",
+   "Larsson",
    "Gonzalo",
-   "Larsson"
+   "Muniz"
   ],
   "scorers_away": [
    "Gy\u00f6keres",
@@ -4365,9 +4449,9 @@
    1
   ],
   "p": [
-   0.517,
-   0.229,
-   0.254
+   0.485,
+   0.235,
+   0.28
   ],
   "scorers_home": [
    "Mbeumo",
@@ -4376,8 +4460,8 @@
   ],
   "scorers_away": [
    "Isidor",
-   "E.Le F\u00e9e",
-   "Diarra"
+   "Tutierov",
+   "E.Le F\u00e9e"
   ],
   "actual": null
  },
@@ -4391,13 +4475,13 @@
    1
   ],
   "p": [
-   0.563,
-   0.232,
-   0.204
+   0.544,
+   0.239,
+   0.218
   ],
   "scorers_home": [
-   "Barnes",
    "Fernandez-Pardo",
+   "Barnes",
    "Willock"
   ],
   "scorers_away": [
@@ -4417,19 +4501,19 @@
    1
   ],
   "p": [
-   0.436,
-   0.257,
-   0.307
+   0.475,
+   0.247,
+   0.277
   ],
   "scorers_home": [
+   "Madjo",
    "N.Jackson",
-   "Alysson",
-   "Manzambi"
+   "Alysson"
   ],
   "scorers_away": [
    "Isak",
-   "Barcola",
-   "Koumas"
+   "Koumas",
+   "Gakpo"
   ],
   "actual": null
  },
@@ -4443,14 +4527,14 @@
    2
   ],
   "p": [
-   0.23,
-   0.202,
-   0.568
+   0.253,
+   0.219,
+   0.528
   ],
   "scorers_home": [
    "Akpom",
    "Maeda",
-   "Flemming"
+   "Emersonn"
   ],
   "scorers_away": [
    "Barco",
