@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:40:38+00:00",
+ "generated": "2026-12-28T03:52:22+00:00",
  "gameweek": 18,
  "gameweek_name": "Gameweek 18",
  "deadline": "2026-12-29T18:00:00Z",
@@ -460,19 +460,19 @@
    "kickoff": "2026-12-30T19:30:00Z",
    "home": "Crystal Palace",
    "away": "Bournemouth",
-   "xg_home": 1.55,
-   "xg_away": 1.65,
-   "p_home": 0.358,
+   "xg_home": 1.56,
+   "xg_away": 1.64,
+   "p_home": 0.361,
    "p_draw": 0.244,
-   "p_away": 0.398,
+   "p_away": 0.395,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "LLDWDD",
-    "xg_for": 1.03,
-    "xg_against": 1.76,
+    "xg_for": 1.05,
+    "xg_against": 1.74,
     "goals_for": 11,
     "goals_against": 12
    },
@@ -488,7 +488,7 @@
    "scorers_home": [
     {
      "name": "Nketiah",
-     "prob": 0.263,
+     "prob": 0.283,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -511,21 +511,21 @@
    "scorers_away": [
     {
      "name": "Kroupi.Jr",
-     "prob": 0.502,
+     "prob": 0.5,
      "doubt": false,
      "pen": true,
      "fav": true
     },
     {
      "name": "Brooks",
-     "prob": 0.448,
+     "prob": 0.447,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Adli",
-     "prob": 0.324,
+     "prob": 0.323,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -534,7 +534,7 @@
    "assists_home": [
     {
      "name": "Osorio",
-     "prob": 0.221,
+     "prob": 0.26,
      "doubt": false
     },
     {
@@ -551,17 +551,17 @@
    "assists_away": [
     {
      "name": "Kluivert",
-     "prob": 0.332,
+     "prob": 0.331,
      "doubt": false
     },
     {
      "name": "Adli",
-     "prob": 0.238,
+     "prob": 0.237,
      "doubt": false
     },
     {
      "name": "Tavernier",
-     "prob": 0.23,
+     "prob": 0.229,
      "doubt": false
     }
    ]
@@ -574,9 +574,9 @@
    "away": "Arsenal",
    "xg_home": 0.87,
    "xg_away": 2.09,
-   "p_home": 0.14,
-   "p_draw": 0.207,
-   "p_away": 0.653,
+   "p_home": 0.142,
+   "p_draw": 0.208,
+   "p_away": 0.65,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
@@ -590,8 +590,8 @@
    },
    "form_away": {
     "form": "DDDWWD",
-    "xg_for": 2.04,
-    "xg_against": 1.5,
+    "xg_for": 2.02,
+    "xg_against": 1.52,
     "goals_for": 12,
     "goals_against": 8
    },
@@ -600,21 +600,21 @@
    "scorers_home": [
     {
      "name": "Larsson",
-     "prob": 0.331,
+     "prob": 0.332,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Gonzalo",
-     "prob": 0.237,
+     "prob": 0.238,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Muniz",
-     "prob": 0.222,
+     "prob": 0.224,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -630,14 +630,14 @@
     },
     {
      "name": "Havertz",
-     "prob": 0.429,
+     "prob": 0.417,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Dowman",
-     "prob": 0.417,
+     "prob": 0.392,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -686,8 +686,8 @@
    "away": "Sunderland",
    "xg_home": 1.84,
    "xg_away": 1.29,
-   "p_home": 0.498,
-   "p_draw": 0.239,
+   "p_home": 0.497,
+   "p_draw": 0.238,
    "p_away": 0.264,
    "pred_home": 2,
    "pred_away": 1,
@@ -695,7 +695,7 @@
    "finished": false,
    "form_home": {
     "form": "LLWLLW",
-    "xg_for": 2.05,
+    "xg_for": 2.06,
     "xg_against": 1.62,
     "goals_for": 9,
     "goals_against": 12
@@ -726,7 +726,7 @@
     },
     {
      "name": "B.Fernandes",
-     "prob": 0.297,
+     "prob": 0.298,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -735,7 +735,7 @@
    "scorers_away": [
     {
      "name": "Isidor",
-     "prob": 0.402,
+     "prob": 0.403,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -775,7 +775,7 @@
    "assists_away": [
     {
      "name": "Diarra",
-     "prob": 0.236,
+     "prob": 0.237,
      "doubt": false
     },
     {
@@ -799,7 +799,7 @@
    "xg_home": 1.71,
    "xg_away": 1.02,
    "p_home": 0.53,
-   "p_draw": 0.251,
+   "p_draw": 0.25,
    "p_away": 0.219,
    "pred_home": 2,
    "pred_away": 1,
@@ -814,8 +814,8 @@
    },
    "form_away": {
     "form": "WDDDWL",
-    "xg_for": 1.66,
-    "xg_against": 1.39,
+    "xg_for": 1.67,
+    "xg_against": 1.4,
     "goals_for": 8,
     "goals_against": 8
    },
@@ -831,7 +831,7 @@
     },
     {
      "name": "Barnes",
-     "prob": 0.286,
+     "prob": 0.287,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -854,14 +854,14 @@
     },
     {
      "name": "Delap",
-     "prob": 0.296,
+     "prob": 0.295,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Gibbs-White",
-     "prob": 0.287,
+     "prob": 0.294,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -875,7 +875,7 @@
     },
     {
      "name": "Barnes",
-     "prob": 0.166,
+     "prob": 0.167,
      "doubt": false
     },
     {
@@ -887,7 +887,7 @@
    "assists_away": [
     {
      "name": "Gibbs-White",
-     "prob": 0.157,
+     "prob": 0.163,
      "doubt": false
     },
     {
@@ -896,8 +896,8 @@
      "doubt": false
     },
     {
-     "name": "Ndoye",
-     "prob": 0.087,
+     "name": "Schlager",
+     "prob": 0.095,
      "doubt": false
     }
    ]
@@ -1132,7 +1132,7 @@
    "team": "Arsenal",
    "opp": "Fulham",
    "venue": "A",
-   "win": 0.653
+   "win": 0.65
   },
   {
    "team": "Man City",
@@ -1168,7 +1168,7 @@
    "team": "Man Utd",
    "opp": "Sunderland",
    "venue": "H",
-   "win": 0.498
+   "win": 0.497
   },
   {
    "team": "Aston Villa",
@@ -1180,13 +1180,13 @@
    "team": "Bournemouth",
    "opp": "Crystal Palace",
    "venue": "A",
-   "win": 0.398
+   "win": 0.395
   },
   {
    "team": "Crystal Palace",
    "opp": "Bournemouth",
    "venue": "H",
-   "win": 0.358
+   "win": 0.361
   },
   {
    "team": "Leeds",
@@ -1246,7 +1246,7 @@
    "team": "Fulham",
    "opp": "Arsenal",
    "venue": "H",
-   "win": 0.14
+   "win": 0.142
   }
  ],
  "results": {
