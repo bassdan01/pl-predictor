@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:21:45+00:00",
+ "generated": "2026-12-29T14:12:14+00:00",
  "gameweek": 18,
  "gameweek_name": "Gameweek 18",
  "deadline": "2026-12-29T18:00:00Z",
@@ -124,11 +124,11 @@
    "kickoff": "2026-12-29T19:30:00Z",
    "home": "Spurs",
    "away": "Brighton",
-   "xg_home": 0.77,
-   "xg_away": 1.43,
-   "p_home": 0.196,
-   "p_draw": 0.283,
-   "p_away": 0.521,
+   "xg_home": 0.88,
+   "xg_away": 1.33,
+   "p_home": 0.241,
+   "p_draw": 0.294,
+   "p_away": 0.465,
    "pred_home": 0,
    "pred_away": 1,
    "actual": null,
@@ -236,11 +236,11 @@
    "kickoff": "2026-12-29T20:15:00Z",
    "home": "Everton",
    "away": "Man City",
-   "xg_home": 1.13,
-   "xg_away": 2.22,
-   "p_home": 0.179,
-   "p_draw": 0.205,
-   "p_away": 0.616,
+   "xg_home": 1.15,
+   "xg_away": 2.2,
+   "p_home": 0.186,
+   "p_draw": 0.208,
+   "p_away": 0.607,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
@@ -460,11 +460,11 @@
    "kickoff": "2026-12-30T19:30:00Z",
    "home": "Crystal Palace",
    "away": "Bournemouth",
-   "xg_home": 1.56,
-   "xg_away": 1.64,
-   "p_home": 0.361,
-   "p_draw": 0.244,
-   "p_away": 0.395,
+   "xg_home": 1.46,
+   "xg_away": 1.74,
+   "p_home": 0.32,
+   "p_draw": 0.242,
+   "p_away": 0.438,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
@@ -572,11 +572,11 @@
    "kickoff": "2026-12-30T19:30:00Z",
    "home": "Fulham",
    "away": "Arsenal",
-   "xg_home": 0.87,
-   "xg_away": 2.09,
-   "p_home": 0.142,
-   "p_draw": 0.208,
-   "p_away": 0.65,
+   "xg_home": 0.88,
+   "xg_away": 2.07,
+   "p_home": 0.146,
+   "p_draw": 0.21,
+   "p_away": 0.644,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
@@ -684,11 +684,11 @@
    "kickoff": "2026-12-30T19:30:00Z",
    "home": "Man Utd",
    "away": "Sunderland",
-   "xg_home": 1.84,
-   "xg_away": 1.29,
-   "p_home": 0.497,
-   "p_draw": 0.238,
-   "p_away": 0.264,
+   "xg_home": 1.96,
+   "xg_away": 1.17,
+   "p_home": 0.552,
+   "p_draw": 0.229,
+   "p_away": 0.22,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -796,11 +796,11 @@
    "kickoff": "2026-12-30T19:30:00Z",
    "home": "Newcastle",
    "away": "Nott'm Forest",
-   "xg_home": 1.71,
-   "xg_away": 1.02,
-   "p_home": 0.53,
-   "p_draw": 0.25,
-   "p_away": 0.219,
+   "xg_home": 1.64,
+   "xg_away": 1.1,
+   "p_home": 0.493,
+   "p_draw": 0.257,
+   "p_away": 0.25,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -908,11 +908,11 @@
    "kickoff": "2026-12-30T20:15:00Z",
    "home": "Aston Villa",
    "away": "Liverpool",
-   "xg_home": 1.73,
-   "xg_away": 1.29,
-   "p_home": 0.472,
-   "p_draw": 0.246,
-   "p_away": 0.281,
+   "xg_home": 1.62,
+   "xg_away": 1.41,
+   "p_home": 0.42,
+   "p_draw": 0.251,
+   "p_away": 0.328,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -1132,19 +1132,25 @@
    "team": "Arsenal",
    "opp": "Fulham",
    "venue": "A",
-   "win": 0.65
+   "win": 0.644
   },
   {
    "team": "Man City",
    "opp": "Everton",
    "venue": "A",
-   "win": 0.616
+   "win": 0.607
   },
   {
    "team": "Brentford",
    "opp": "Coventry City",
    "venue": "A",
    "win": 0.6
+  },
+  {
+   "team": "Man Utd",
+   "opp": "Sunderland",
+   "venue": "H",
+   "win": 0.552
   },
   {
    "team": "Chelsea",
@@ -1156,37 +1162,25 @@
    "team": "Newcastle",
    "opp": "Nott'm Forest",
    "venue": "H",
-   "win": 0.53
+   "win": 0.493
   },
   {
    "team": "Brighton",
    "opp": "Spurs",
    "venue": "A",
-   "win": 0.521
-  },
-  {
-   "team": "Man Utd",
-   "opp": "Sunderland",
-   "venue": "H",
-   "win": 0.497
-  },
-  {
-   "team": "Aston Villa",
-   "opp": "Liverpool",
-   "venue": "H",
-   "win": 0.472
+   "win": 0.465
   },
   {
    "team": "Bournemouth",
    "opp": "Crystal Palace",
    "venue": "A",
-   "win": 0.395
+   "win": 0.438
   },
   {
-   "team": "Crystal Palace",
-   "opp": "Bournemouth",
+   "team": "Aston Villa",
+   "opp": "Liverpool",
    "venue": "H",
-   "win": 0.361
+   "win": 0.42
   },
   {
    "team": "Leeds",
@@ -1204,13 +1198,25 @@
    "team": "Liverpool",
    "opp": "Aston Villa",
    "venue": "A",
-   "win": 0.281
+   "win": 0.328
   },
   {
-   "team": "Sunderland",
-   "opp": "Man Utd",
+   "team": "Crystal Palace",
+   "opp": "Bournemouth",
+   "venue": "H",
+   "win": 0.32
+  },
+  {
+   "team": "Nott'm Forest",
+   "opp": "Newcastle",
    "venue": "A",
-   "win": 0.264
+   "win": 0.25
+  },
+  {
+   "team": "Spurs",
+   "opp": "Brighton",
+   "venue": "H",
+   "win": 0.241
   },
   {
    "team": "Ipswich Town",
@@ -1219,16 +1225,16 @@
    "win": 0.236
   },
   {
-   "team": "Nott'm Forest",
-   "opp": "Newcastle",
+   "team": "Sunderland",
+   "opp": "Man Utd",
    "venue": "A",
-   "win": 0.219
+   "win": 0.22
   },
   {
-   "team": "Spurs",
-   "opp": "Brighton",
+   "team": "Everton",
+   "opp": "Man City",
    "venue": "H",
-   "win": 0.196
+   "win": 0.186
   },
   {
    "team": "Coventry City",
@@ -1237,16 +1243,10 @@
    "win": 0.182
   },
   {
-   "team": "Everton",
-   "opp": "Man City",
-   "venue": "H",
-   "win": 0.179
-  },
-  {
    "team": "Fulham",
    "opp": "Arsenal",
    "venue": "H",
-   "win": 0.142
+   "win": 0.146
   }
  ],
  "results": {
