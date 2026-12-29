@@ -4378,7 +4378,31 @@
    "James",
    "Nmecha"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    5
+   ],
+   "scorers_home": [],
+   "scorers_away": [
+    {
+     "name": "Stach",
+     "n": 2
+    },
+    {
+     "name": "Justin",
+     "n": 1
+    },
+    {
+     "name": "Calvert-Lewin",
+     "n": 1
+    },
+    {
+     "name": "Elvedi",
+     "n": 1
+    }
+   ]
+  }
  },
  "180": {
   "gw": 18,
@@ -4404,7 +4428,24 @@
    "Hinshelwood",
    "Kostoulas"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    1,
+    1
+   ],
+   "scorers_home": [
+    {
+     "name": "Marmoush",
+     "n": 1
+    }
+   ],
+   "scorers_away": [
+    {
+     "name": "Kostoulas",
+     "n": 1
+    }
+   ]
+  }
  },
  "174": {
   "gw": 18,
@@ -4430,7 +4471,14 @@
    "O'Reilly",
    "Cherki"
   ],
-  "actual": null
+  "actual": {
+   "score": [
+    0,
+    0
+   ],
+   "scorers_home": [],
+   "scorers_away": []
+  }
  },
  "172": {
   "gw": 18,
@@ -4611,6 +4659,266 @@
    "Jo\u00e3o Pedro",
    "Barco",
    "Est\u00eav\u00e3o"
+  ],
+  "actual": null
+ },
+ "186": {
+  "gw": 19,
+  "kickoff": "2027-01-01T20:00:00Z",
+  "home": "Leeds",
+  "away": "Everton",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.679,
+   0.216,
+   0.104
+  ],
+  "scorers_home": [
+   "Calvert-Lewin",
+   "James",
+   "Nmecha"
+  ],
+  "scorers_away": [
+   "Alcaraz",
+   "Barry",
+   "Dewsbury-Hall"
+  ],
+  "actual": null
+ },
+ "184": {
+  "gw": 19,
+  "kickoff": "2027-01-02T12:30:00Z",
+  "home": "Brighton",
+  "away": "Man Utd",
+  "pred": [
+   3,
+   1
+  ],
+  "p": [
+   0.746,
+   0.152,
+   0.101
+  ],
+  "scorers_home": [
+   "Minteh",
+   "Hinshelwood",
+   "Kostoulas"
+  ],
+  "scorers_away": [
+   "Mbeumo",
+   "Cunha",
+   "B.Fernandes"
+  ],
+  "actual": null
+ },
+ "181": {
+  "gw": 19,
+  "kickoff": "2027-01-02T15:00:00Z",
+  "home": "Arsenal",
+  "away": "Ipswich Town",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.737,
+   0.167,
+   0.096
+  ],
+  "scorers_home": [
+   "Gy\u00f6keres",
+   "Havertz",
+   "Dowman"
+  ],
+  "scorers_away": [
+   "Akpom",
+   "Maeda",
+   "Emersonn"
+  ],
+  "actual": null
+ },
+ "183": {
+  "gw": 19,
+  "kickoff": "2027-01-02T15:00:00Z",
+  "home": "Brentford",
+  "away": "Crystal Palace",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.65,
+   0.192,
+   0.158
+  ],
+  "scorers_home": [
+   "Thiago",
+   "Schade",
+   "Anthony"
+  ],
+  "scorers_away": [
+   "Nketiah",
+   "Strand Larsen",
+   "Osorio"
+  ],
+  "actual": null
+ },
+ "187": {
+  "gw": 19,
+  "kickoff": "2027-01-02T15:00:00Z",
+  "home": "Liverpool",
+  "away": "Coventry City",
+  "pred": [
+   3,
+   1
+  ],
+  "p": [
+   0.748,
+   0.16,
+   0.092
+  ],
+  "scorers_home": [
+   "Isak",
+   "Koumas",
+   "Gakpo"
+  ],
+  "scorers_away": [
+   "Thomas-Asante",
+   "Mason-Clark",
+   "Rudoni"
+  ],
+  "actual": null
+ },
+ "189": {
+  "gw": 19,
+  "kickoff": "2027-01-02T15:00:00Z",
+  "home": "Nott'm Forest",
+  "away": "Fulham",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.586,
+   0.24,
+   0.174
+  ],
+  "scorers_home": [
+   "Ndoye",
+   "Delap",
+   "Gibbs-White"
+  ],
+  "scorers_away": [
+   "Larsson",
+   "Gonzalo",
+   "Muniz"
+  ],
+  "actual": null
+ },
+ "190": {
+  "gw": 19,
+  "kickoff": "2027-01-02T15:00:00Z",
+  "home": "Sunderland",
+  "away": "Hull City",
+  "pred": [
+   1,
+   0
+  ],
+  "p": [
+   0.392,
+   0.281,
+   0.327
+  ],
+  "scorers_home": [
+   "Isidor",
+   "Tutierov",
+   "E.Le F\u00e9e"
+  ],
+  "scorers_away": [
+   "Belloumi",
+   "Gelhardt",
+   "Cho"
+  ],
+  "actual": null
+ },
+ "182": {
+  "gw": 19,
+  "kickoff": "2027-01-02T17:30:00Z",
+  "home": "Bournemouth",
+  "away": "Aston Villa",
+  "pred": [
+   1,
+   2
+  ],
+  "p": [
+   0.254,
+   0.24,
+   0.506
+  ],
+  "scorers_home": [
+   "Kroupi.Jr",
+   "Brooks",
+   "Adli"
+  ],
+  "scorers_away": [
+   "Madjo",
+   "N.Jackson",
+   "Alysson"
+  ],
+  "actual": null
+ },
+ "185": {
+  "gw": 19,
+  "kickoff": "2027-01-03T14:00:00Z",
+  "home": "Chelsea",
+  "away": "Newcastle",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.42,
+   0.231,
+   0.349
+  ],
+  "scorers_home": [
+   "Jo\u00e3o Pedro",
+   "Barco",
+   "Est\u00eav\u00e3o"
+  ],
+  "scorers_away": [
+   "Fernandez-Pardo",
+   "Barnes",
+   "Wissa"
+  ],
+  "actual": null
+ },
+ "188": {
+  "gw": 19,
+  "kickoff": "2027-01-03T16:30:00Z",
+  "home": "Man City",
+  "away": "Spurs",
+  "pred": [
+   2,
+   1
+  ],
+  "p": [
+   0.487,
+   0.27,
+   0.243
+  ],
+  "scorers_home": [
+   "Haaland",
+   "Ndiaye",
+   "Foden"
+  ],
+  "scorers_away": [
+   "Maddison",
+   "Williams-Barnett",
+   "Solanke"
   ],
   "actual": null
  }
