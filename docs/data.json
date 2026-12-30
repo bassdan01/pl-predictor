@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:56:37+00:00",
+ "generated": "2026-12-30T04:06:49+00:00",
  "gameweek": 19,
  "gameweek_name": "Gameweek 19",
  "deadline": "2027-01-01T18:30:00Z",
@@ -12,25 +12,25 @@
    "kickoff": "2027-01-01T20:00:00Z",
    "home": "Leeds",
    "away": "Everton",
-   "xg_home": 1.89,
+   "xg_home": 1.91,
    "xg_away": 0.6,
-   "p_home": 0.679,
-   "p_draw": 0.216,
-   "p_away": 0.104,
+   "p_home": 0.683,
+   "p_draw": 0.214,
+   "p_away": 0.103,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "LWDWLW",
-    "xg_for": 1.59,
+    "xg_for": 1.64,
     "xg_against": 1.02,
     "goals_for": 10,
     "goals_against": 5
    },
    "form_away": {
     "form": "LDLLLD",
-    "xg_for": 1.41,
+    "xg_for": 1.42,
     "xg_against": 1.6,
     "goals_for": 5,
     "goals_against": 10
@@ -54,7 +54,7 @@
     },
     {
      "name": "Nmecha",
-     "prob": 0.268,
+     "prob": 0.342,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -70,14 +70,14 @@
     },
     {
      "name": "Barry",
-     "prob": 0.258,
+     "prob": 0.257,
      "doubt": false,
      "pen": true,
      "fav": false
     },
     {
      "name": "Dewsbury-Hall",
-     "prob": 0.103,
+     "prob": 0.104,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -108,7 +108,7 @@
     },
     {
      "name": "Dewsbury-Hall",
-     "prob": 0.091,
+     "prob": 0.09,
      "doubt": false
     },
     {
@@ -684,11 +684,11 @@
    "kickoff": "2027-01-02T15:00:00Z",
    "home": "Sunderland",
    "away": "Hull City",
-   "xg_home": 1.33,
+   "xg_home": 1.34,
    "xg_away": 1.19,
-   "p_home": 0.392,
-   "p_draw": 0.281,
-   "p_away": 0.327,
+   "p_home": 0.396,
+   "p_draw": 0.28,
+   "p_away": 0.324,
    "pred_home": 1,
    "pred_away": 0,
    "actual": null,
@@ -703,7 +703,7 @@
    "form_away": {
     "form": "DWWLDL",
     "xg_for": 1.04,
-    "xg_against": 1.88,
+    "xg_against": 1.93,
     "goals_for": 7,
     "goals_against": 9
    },
@@ -712,21 +712,21 @@
    "scorers_home": [
     {
      "name": "Isidor",
-     "prob": 0.351,
+     "prob": 0.354,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Tutierov",
-     "prob": 0.234,
+     "prob": 0.236,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "E.Le F\u00e9e",
-     "prob": 0.184,
+     "prob": 0.185,
      "doubt": true,
      "pen": true,
      "fav": false
@@ -735,7 +735,7 @@
    "scorers_away": [
     {
      "name": "Belloumi",
-     "prob": 0.212,
+     "prob": 0.217,
      "doubt": false,
      "pen": false,
      "fav": true
@@ -749,7 +749,7 @@
     },
     {
      "name": "Cho",
-     "prob": 0.188,
+     "prob": 0.178,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -758,12 +758,12 @@
    "assists_home": [
     {
      "name": "Diarra",
-     "prob": 0.203,
+     "prob": 0.205,
      "doubt": false
     },
     {
      "name": "Hume",
-     "prob": 0.161,
+     "prob": 0.162,
      "doubt": false
     },
     {
@@ -1021,10 +1021,10 @@
    "home": "Man City",
    "away": "Spurs",
    "xg_home": 1.52,
-   "xg_away": 1.0,
-   "p_home": 0.487,
+   "xg_away": 1.01,
+   "p_home": 0.486,
    "p_draw": 0.27,
-   "p_away": 0.243,
+   "p_away": 0.244,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -1032,7 +1032,7 @@
    "form_home": {
     "form": "WDDWWD",
     "xg_for": 1.92,
-    "xg_against": 1.07,
+    "xg_against": 1.08,
     "goals_for": 10,
     "goals_against": 6
    },
@@ -1055,7 +1055,7 @@
     },
     {
      "name": "Ndiaye",
-     "prob": 0.222,
+     "prob": 0.223,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -1071,21 +1071,21 @@
    "scorers_away": [
     {
      "name": "Maddison",
-     "prob": 0.244,
+     "prob": 0.245,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "Williams-Barnett",
-     "prob": 0.231,
+     "prob": 0.232,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Solanke",
-     "prob": 0.23,
+     "prob": 0.231,
      "doubt": false,
      "pen": true,
      "fav": false
@@ -1111,12 +1111,12 @@
    "assists_away": [
     {
      "name": "Maddison",
-     "prob": 0.131,
+     "prob": 0.132,
      "doubt": false
     },
     {
      "name": "Pedro Porro",
-     "prob": 0.128,
+     "prob": 0.129,
      "doubt": false
     },
     {
@@ -1150,7 +1150,7 @@
    "team": "Leeds",
    "opp": "Everton",
    "venue": "H",
-   "win": 0.679
+   "win": 0.683
   },
   {
    "team": "Brentford",
@@ -1174,7 +1174,7 @@
    "team": "Man City",
    "opp": "Spurs",
    "venue": "H",
-   "win": 0.487
+   "win": 0.486
   },
   {
    "team": "Chelsea",
@@ -1186,7 +1186,7 @@
    "team": "Sunderland",
    "opp": "Hull City",
    "venue": "H",
-   "win": 0.392
+   "win": 0.396
   },
   {
    "team": "Newcastle",
@@ -1198,7 +1198,7 @@
    "team": "Hull City",
    "opp": "Sunderland",
    "venue": "A",
-   "win": 0.327
+   "win": 0.324
   },
   {
    "team": "Bournemouth",
@@ -1210,7 +1210,7 @@
    "team": "Spurs",
    "opp": "Man City",
    "venue": "A",
-   "win": 0.243
+   "win": 0.244
   },
   {
    "team": "Fulham",
@@ -1228,7 +1228,7 @@
    "team": "Everton",
    "opp": "Leeds",
    "venue": "A",
-   "win": 0.104
+   "win": 0.103
   },
   {
    "team": "Man Utd",
