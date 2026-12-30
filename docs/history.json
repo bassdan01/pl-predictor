@@ -4698,8 +4698,8 @@
    1
   ],
   "p": [
-   0.746,
-   0.152,
+   0.747,
+   0.151,
    0.101
   ],
   "scorers_home": [
@@ -4906,9 +4906,9 @@
    1
   ],
   "p": [
-   0.486,
-   0.27,
-   0.244
+   0.487,
+   0.269,
+   0.245
   ],
   "scorers_home": [
    "Haaland",
@@ -4917,8 +4917,8 @@
   ],
   "scorers_away": [
    "Maddison",
-   "Williams-Barnett",
-   "Solanke"
+   "Solanke",
+   "Williams-Barnett"
   ],
   "actual": null
  }
