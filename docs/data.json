@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T13:39:55+00:00",
+ "generated": "2026-12-31T22:56:51+00:00",
  "gameweek": 19,
  "gameweek_name": "Gameweek 19",
  "deadline": "2027-01-01T18:30:00Z",
@@ -12,11 +12,11 @@
    "kickoff": "2027-01-01T20:00:00Z",
    "home": "Leeds",
    "away": "Everton",
-   "xg_home": 1.85,
-   "xg_away": 0.6,
-   "p_home": 0.67,
-   "p_draw": 0.222,
-   "p_away": 0.109,
+   "xg_home": 1.7,
+   "xg_away": 0.75,
+   "p_home": 0.595,
+   "p_draw": 0.248,
+   "p_away": 0.157,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -124,11 +124,11 @@
    "kickoff": "2027-01-02T12:30:00Z",
    "home": "Brighton",
    "away": "Man Utd",
-   "xg_home": 2.39,
-   "xg_away": 0.99,
-   "p_home": 0.679,
-   "p_draw": 0.185,
-   "p_away": 0.136,
+   "xg_home": 2.2,
+   "xg_away": 1.18,
+   "p_home": 0.602,
+   "p_draw": 0.208,
+   "p_away": 0.19,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -348,12 +348,12 @@
    "kickoff": "2027-01-02T15:00:00Z",
    "home": "Brentford",
    "away": "Crystal Palace",
-   "xg_home": 2.54,
-   "xg_away": 0.98,
-   "p_home": 0.707,
-   "p_draw": 0.172,
-   "p_away": 0.121,
-   "pred_home": 3,
+   "xg_home": 2.4,
+   "xg_away": 1.11,
+   "p_home": 0.654,
+   "p_draw": 0.189,
+   "p_away": 0.157,
+   "pred_home": 2,
    "pred_away": 1,
    "actual": null,
    "finished": false,
@@ -572,11 +572,11 @@
    "kickoff": "2027-01-02T15:00:00Z",
    "home": "Nott'm Forest",
    "away": "Fulham",
-   "xg_home": 1.87,
-   "xg_away": 0.97,
-   "p_home": 0.578,
-   "p_draw": 0.234,
-   "p_away": 0.187,
+   "xg_home": 1.79,
+   "xg_away": 1.05,
+   "p_home": 0.543,
+   "p_draw": 0.243,
+   "p_away": 0.214,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -684,11 +684,11 @@
    "kickoff": "2027-01-02T15:00:00Z",
    "home": "Sunderland",
    "away": "Hull City",
-   "xg_home": 1.18,
-   "xg_away": 1.21,
-   "p_home": 0.348,
+   "xg_home": 1.15,
+   "xg_away": 1.25,
+   "p_home": 0.331,
    "p_draw": 0.29,
-   "p_away": 0.362,
+   "p_away": 0.38,
    "pred_home": 0,
    "pred_away": 1,
    "actual": null,
@@ -708,25 +708,25 @@
     "goals_against": 9
    },
    "injured_home": 0,
-   "injured_away": 5,
+   "injured_away": 0,
    "scorers_home": [
     {
      "name": "Isidor",
-     "prob": 0.337,
+     "prob": 0.329,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "E.Le F\u00e9e",
-     "prob": 0.231,
+     "prob": 0.225,
      "doubt": false,
      "pen": true,
      "fav": false
     },
     {
      "name": "Tutierov",
-     "prob": 0.161,
+     "prob": 0.156,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -758,17 +758,17 @@
    "assists_home": [
     {
      "name": "Diarra",
-     "prob": 0.207,
+     "prob": 0.201,
      "doubt": true
     },
     {
      "name": "Hume",
-     "prob": 0.169,
+     "prob": 0.164,
      "doubt": false
     },
     {
      "name": "E.Le F\u00e9e",
-     "prob": 0.12,
+     "prob": 0.116,
      "doubt": false
     }
    ],
@@ -796,13 +796,13 @@
    "kickoff": "2027-01-02T17:30:00Z",
    "home": "Bournemouth",
    "away": "Aston Villa",
-   "xg_home": 1.6,
-   "xg_away": 1.71,
-   "p_home": 0.357,
-   "p_draw": 0.239,
-   "p_away": 0.404,
-   "pred_home": 1,
-   "pred_away": 2,
+   "xg_home": 1.68,
+   "xg_away": 1.63,
+   "p_home": 0.391,
+   "p_draw": 0.24,
+   "p_away": 0.37,
+   "pred_home": 2,
+   "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
@@ -908,11 +908,11 @@
    "kickoff": "2027-01-03T14:00:00Z",
    "home": "Chelsea",
    "away": "Newcastle",
-   "xg_home": 2.13,
-   "xg_away": 1.5,
-   "p_home": 0.517,
-   "p_draw": 0.217,
-   "p_away": 0.266,
+   "xg_home": 2.17,
+   "xg_away": 1.47,
+   "p_home": 0.532,
+   "p_draw": 0.214,
+   "p_away": 0.254,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
@@ -1020,13 +1020,13 @@
    "kickoff": "2027-01-03T16:30:00Z",
    "home": "Man City",
    "away": "Spurs",
-   "xg_home": 1.48,
-   "xg_away": 1.03,
-   "p_home": 0.468,
-   "p_draw": 0.274,
-   "p_away": 0.258,
-   "pred_home": 1,
-   "pred_away": 0,
+   "xg_home": 1.56,
+   "xg_away": 0.95,
+   "p_home": 0.511,
+   "p_draw": 0.266,
+   "p_away": 0.223,
+   "pred_home": 2,
+   "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
@@ -1144,97 +1144,97 @@
    "team": "Brentford",
    "opp": "Crystal Palace",
    "venue": "H",
-   "win": 0.707
+   "win": 0.654
   },
   {
    "team": "Brighton",
    "opp": "Man Utd",
    "venue": "H",
-   "win": 0.679
+   "win": 0.602
   },
   {
    "team": "Leeds",
    "opp": "Everton",
    "venue": "H",
-   "win": 0.67
+   "win": 0.595
   },
   {
    "team": "Nott'm Forest",
    "opp": "Fulham",
    "venue": "H",
-   "win": 0.578
+   "win": 0.543
   },
   {
    "team": "Chelsea",
    "opp": "Newcastle",
    "venue": "H",
-   "win": 0.517
+   "win": 0.532
   },
   {
    "team": "Man City",
    "opp": "Spurs",
    "venue": "H",
-   "win": 0.468
-  },
-  {
-   "team": "Aston Villa",
-   "opp": "Bournemouth",
-   "venue": "A",
-   "win": 0.404
-  },
-  {
-   "team": "Hull City",
-   "opp": "Sunderland",
-   "venue": "A",
-   "win": 0.362
+   "win": 0.511
   },
   {
    "team": "Bournemouth",
    "opp": "Aston Villa",
    "venue": "H",
-   "win": 0.357
+   "win": 0.391
+  },
+  {
+   "team": "Hull City",
+   "opp": "Sunderland",
+   "venue": "A",
+   "win": 0.38
+  },
+  {
+   "team": "Aston Villa",
+   "opp": "Bournemouth",
+   "venue": "A",
+   "win": 0.37
   },
   {
    "team": "Sunderland",
    "opp": "Hull City",
    "venue": "H",
-   "win": 0.348
+   "win": 0.331
   },
   {
    "team": "Newcastle",
    "opp": "Chelsea",
    "venue": "A",
-   "win": 0.266
+   "win": 0.254
   },
   {
    "team": "Spurs",
    "opp": "Man City",
    "venue": "A",
-   "win": 0.258
+   "win": 0.223
   },
   {
    "team": "Fulham",
    "opp": "Nott'm Forest",
    "venue": "A",
-   "win": 0.187
+   "win": 0.214
   },
   {
    "team": "Man Utd",
    "opp": "Brighton",
    "venue": "A",
-   "win": 0.136
-  },
-  {
-   "team": "Crystal Palace",
-   "opp": "Brentford",
-   "venue": "A",
-   "win": 0.121
+   "win": 0.19
   },
   {
    "team": "Everton",
    "opp": "Leeds",
    "venue": "A",
-   "win": 0.109
+   "win": 0.157
+  },
+  {
+   "team": "Crystal Palace",
+   "opp": "Brentford",
+   "venue": "A",
+   "win": 0.157
   },
   {
    "team": "Coventry City",
