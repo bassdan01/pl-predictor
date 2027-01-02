@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:59:45+00:00",
+ "generated": "2027-01-02T04:00:29+00:00",
  "gameweek": 20,
  "gameweek_name": "Gameweek 20",
  "deadline": "2027-01-05T18:00:00Z",
@@ -46,15 +46,15 @@
      "fav": true
     },
     {
-     "name": "Dowman",
-     "prob": 0.261,
-     "doubt": false,
-     "pen": false,
+     "name": "Saka",
+     "prob": 0.279,
+     "doubt": true,
+     "pen": true,
      "fav": false
     },
     {
-     "name": "Havertz",
-     "prob": 0.258,
+     "name": "Dowman",
+     "prob": 0.261,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -237,10 +237,10 @@
    "home": "Everton",
    "away": "Aston Villa",
    "xg_home": 1.24,
-   "xg_away": 2.08,
-   "p_home": 0.218,
-   "p_draw": 0.219,
-   "p_away": 0.563,
+   "xg_away": 2.07,
+   "p_home": 0.22,
+   "p_draw": 0.22,
+   "p_away": 0.559,
    "pred_home": 1,
    "pred_away": 2,
    "actual": null,
@@ -248,7 +248,7 @@
    "form_home": {
     "form": "DLLLDL",
     "xg_for": 1.2,
-    "xg_against": 1.72,
+    "xg_against": 1.69,
     "goals_for": 5,
     "goals_against": 11
    },
@@ -271,14 +271,14 @@
     },
     {
      "name": "Alcaraz",
-     "prob": 0.327,
+     "prob": 0.331,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Dewsbury-Hall",
-     "prob": 0.182,
+     "prob": 0.18,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -287,21 +287,21 @@
    "scorers_away": [
     {
      "name": "Madjo",
-     "prob": 0.731,
+     "prob": 0.728,
      "doubt": false,
      "pen": false,
      "fav": true
     },
     {
      "name": "N.Jackson",
-     "prob": 0.442,
+     "prob": 0.439,
      "doubt": false,
      "pen": false,
      "fav": false
     },
     {
      "name": "Alysson",
-     "prob": 0.385,
+     "prob": 0.382,
      "doubt": false,
      "pen": false,
      "fav": false
@@ -327,17 +327,17 @@
    "assists_away": [
     {
      "name": "Buend\u00eda",
-     "prob": 0.305,
+     "prob": 0.304,
      "doubt": false
     },
     {
      "name": "Manzambi",
-     "prob": 0.268,
+     "prob": 0.266,
      "doubt": false
     },
     {
      "name": "Madjo",
-     "prob": 0.208,
+     "prob": 0.206,
      "doubt": false
     }
    ]
@@ -533,11 +533,6 @@
    ],
    "assists_home": [
     {
-     "name": "Diarra",
-     "prob": 0.169,
-     "doubt": true
-    },
-    {
      "name": "Hume",
      "prob": 0.138,
      "doubt": false
@@ -545,6 +540,11 @@
     {
      "name": "E.Le F\u00e9e",
      "prob": 0.097,
+     "doubt": false
+    },
+    {
+     "name": "Mukiele",
+     "prob": 0.062,
      "doubt": false
     }
    ],
@@ -908,18 +908,18 @@
    "kickoff": "2027-01-06T20:15:00Z",
    "home": "Leeds",
    "away": "Man City",
-   "xg_home": 1.52,
+   "xg_home": 1.51,
    "xg_away": 1.04,
-   "p_home": 0.478,
-   "p_draw": 0.269,
-   "p_away": 0.252,
+   "p_home": 0.476,
+   "p_draw": 0.27,
+   "p_away": 0.254,
    "pred_home": 2,
    "pred_away": 1,
    "actual": null,
    "finished": false,
    "form_home": {
     "form": "WDWLWW",
-    "xg_for": 1.96,
+    "xg_for": 1.92,
     "xg_against": 0.97,
     "goals_for": 13,
     "goals_against": 4
@@ -936,7 +936,7 @@
    "scorers_home": [
     {
      "name": "Calvert-Lewin",
-     "prob": 0.449,
+     "prob": 0.446,
      "doubt": false,
      "pen": true,
      "fav": true
@@ -1156,13 +1156,13 @@
    "team": "Aston Villa",
    "opp": "Everton",
    "venue": "A",
-   "win": 0.563
+   "win": 0.559
   },
   {
    "team": "Leeds",
    "opp": "Man City",
    "venue": "H",
-   "win": 0.478
+   "win": 0.476
   },
   {
    "team": "Arsenal",
@@ -1216,13 +1216,13 @@
    "team": "Man City",
    "opp": "Leeds",
    "venue": "A",
-   "win": 0.252
+   "win": 0.254
   },
   {
    "team": "Everton",
    "opp": "Aston Villa",
    "venue": "H",
-   "win": 0.218
+   "win": 0.22
   },
   {
    "team": "Sunderland",
